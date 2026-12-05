@@ -1,6 +1,6 @@
-# Free nodes subscription - Daily update 2026-12-05
-# Tested working nodes: 80 (HTTP/SOCKS5 verified with generate_204)
-# Sources: multiple GitHub free node pools + public proxy lists
+# Free nodes subscription - Daily update 2026-12-06
+# Tested working nodes: 60 (HTTP/SOCKS5 verified with generate_204)
+# Sources: GitHub free pools + public proxy lists (FusionProxies, TheSpeedX, etc.)
 
 mixed-port: 7890
 allow-lan: true
@@ -8,838 +8,382 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: SOCKS5-1
-  type: socks5
-  server: 148.113.175.17
-  port: 1090
-  udp: true
-- name: HTTP-2
+- name: HTTP-01-195.114.209.50:80
   type: http
-  server: 20.98.234.24
+  server: 195.114.209.50
+  port: 80
+- name: HTTP-02-64.188.29.191:8080
+  type: http
+  server: 64.188.29.191
   port: 8080
-  udp: true
-- name: HTTP-4
+- name: HTTP-03-194.150.110.134:80
   type: http
-  server: 134.199.192.3
+  server: 194.150.110.134
+  port: 80
+- name: HTTP-04-137.66.1.45:80
+  type: http
+  server: 137.66.1.45
+  port: 80
+- name: HTTP-05-203.19.38.114:1080
+  type: http
+  server: 203.19.38.114
+  port: 1080
+- name: HTTP-06-206.189.77.238:3128
+  type: http
+  server: 206.189.77.238
   port: 3128
-  udp: true
-- name: SOCKS5-6
-  type: socks5
-  server: 70.38.101.182
-  port: 40000
-  udp: true
-- name: HTTP-8
+- name: HTTP-07-91.107.248.7:80
   type: http
-  server: 158.247.125.5
-  port: 9443
-  udp: true
-- name: SOCKS5-7
-  type: socks5
-  server: 45.61.188.134
-  port: 44499
-  udp: true
-- name: SOCKS5-9
-  type: socks5
-  server: 31.207.89.159
+  server: 91.107.248.7
+  port: 80
+- name: HTTP-08-85.137.90.190:80
+  type: http
+  server: 85.137.90.190
+  port: 80
+- name: HTTP-09-163.172.167.48:80
+  type: http
+  server: 163.172.167.48
+  port: 80
+- name: HTTP-10-20.235.56.94:8080
+  type: http
+  server: 20.235.56.94
+  port: 8080
+- name: SOCKS5-11-183.106.215.208:1080
+  server: 183.106.215.208
   port: 1080
-  udp: true
-- name: D🔴🇺🇸hos[🎬🐙]_dokng.com_4e17894f
-  type: http
-  server: 154.26.192.123
-  port: 10988
-  udp: true
-  username: fQ67Dpe5dU
-  password: gs4BXwT6SW
-- name: 🇹🇭TH_1|219KB/s|R002-260618 [adb3477e8887]
   type: socks5
-  server: 103.145.70.122
-  port: 1080
   udp: true
-- name: D🔴🇹🇭hos_dokng.com_021435aa
+- name: HTTP-12-157.100.63.247:999
   type: http
-  server: 154.26.192.123
-  port: 10988
-  udp: true
-  username: fQ67Dpe5dU
-  password: gs4BXwT6SW
-- name: D🔴🇹🇭hos_dokng.com_5acf8d13
+  server: 157.100.63.247
+  port: 999
+- name: HTTP-13-203.18.159.164:80
   type: http
-  server: 154.26.192.123
-  port: 10988
-  udp: true
-  username: fQ67Dpe5dU
-  password: gs4BXwT6SW
-- name: D🔴🇹🇭hos_dokng.com_18746d5d
+  server: 203.18.159.164
+  port: 80
+- name: HTTP-14-102.244.78.61:8084
   type: http
-  server: 154.26.192.123
-  port: 10988
-  udp: true
-  username: fQ67Dpe5dU
-  password: gs4BXwT6SW
-- name: '75'
-  type: http
-  server: 43.128.144.133
-  port: 18080
-  udp: true
-- name: '77'
+  server: 102.244.78.61
+  port: 8084
+- name: HTTP-15-103.244.243.155:3128
   type: http
   server: 103.244.243.155
   port: 3128
-  udp: true
-- name: '74'
+- name: HTTP-16-47.52.223.161:5872
   type: http
-  server: 41.220.22.7
+  server: 47.52.223.161
+  port: 5872
+- name: HTTP-17-167.99.236.14:80
+  type: http
+  server: 167.99.236.14
   port: 80
-  udp: true
-- name: '76'
+- name: HTTP-18-80.74.54.148:3128
   type: http
-  server: 197.221.240.178
-  port: 80
-  udp: true
-- name: '95'
-  type: http
-  server: 165.154.162.73
-  port: 8888
-  udp: true
-- name: '97'
-  type: http
-  server: 200.70.35.2
-  port: 8080
-  udp: true
-- name: '111'
-  type: http
-  server: 41.33.60.42
-  port: 8081
-  udp: true
-- name: '[ermaozi#036] 🇺🇸US_3|2.2MB/s'
-  type: http
-  server: 196.1.93.16
-  port: 80
-  udp: true
-- name: '[ermaozi#044] 🇲🇽MX_1|2.5MB/s'
-  type: http
-  server: 198.244.254.77
+  server: 80.74.54.148
   port: 3128
-  udp: true
-- name: '[ermaozi#037] 🇮🇹IT_10|1.2MB/s'
+- name: HTTP-19-43.161.205.36:80
   type: http
   server: 43.161.205.36
   port: 80
-  udp: true
-- name: '[ermaozi#065] 🇳🇱NL_14|1.2MB/s'
-  type: http
-  server: 27.69.70.18
-  port: 2033
-  udp: true
-- name: KR - zhuhai.uk 02
-  type: http
-  server: 41.222.158.25
-  port: 8080
-  udp: true
-- name: '[ermaozi#069] 🇺🇸US_12|1.1MB/s'
-  type: http
-  server: 180.191.142.241
-  port: 8081
-  udp: true
-- name: JP - zhuhai.uk
-  type: http
-  server: 103.153.83.47
-  port: 8080
-  udp: true
-- name: MX - zhuhai.uk
-  type: http
-  server: 167.71.245.33
-  port: 3128
-  udp: true
-- name: SG - zhuhai.uk
-  type: http
-  server: 38.158.83.241
+- name: HTTP-20-45.65.137.218:999
   port: 999
-  udp: true
-- name: TH - zhuhai.uk
+  server: 45.65.137.218
+  skip-cert-verify: true
   type: http
-  server: 43.246.208.159
+- name: HTTP-21-90.156.160.234:3128
+  type: http
+  server: 90.156.160.234
   port: 3128
-  udp: true
-- name: '[zhuhaiuk#024] VN - zhuhai.uk'
+- name: HTTP-22-51.75.206.209:80
   type: http
-  server: 38.226.251.66
+  server: 51.75.206.209
+  port: 80
+- name: HTTP-23-181.78.94.45:999
+  type: http
+  server: 181.78.94.45
   port: 999
-  udp: true
-- name: '[zhuhaiuk#025] TH - zhuhai.uk'
-  type: http
-  server: 41.33.203.238
-  port: 1975
-  udp: true
-- name: '[ermaozi#043] 🇮🇩ID_1|2.0MB/s'
-  type: http
-  server: 190.122.185.170
-  port: 999
-  udp: true
-- name: '[ermaozi#064] 🇮🇩ID_2|1.3MB/s'
-  type: http
-  server: 162.243.49.27
-  port: 3128
-  udp: true
-- name: SOCKS5-5
-  type: socks5
-  server: 122.160.30.99
-  port: 80
-  udp: true
-- name: HTTP-10
-  type: http
-  server: 34.43.46.91
-  port: 80
-  udp: true
-- name: 🇺🇸 065  | ⬇️ 7KB/s
-  type: http
-  server: 197.248.75.221
-  port: 8105
-  udp: true
-- name: 🇳🇱 047  | ⬇️ 3KB/s
-  type: http
-  server: 201.165.164.22
-  port: 999
-  udp: true
-- name: HTTP-154.53.61.174:3128
-  type: http
-  server: 154.53.61.174
-  port: 3128
-  udp: true
-- name: HTTP-43.128.144.133:18080
-  type: http
-  server: 43.128.144.133
-  port: 18080
-  udp: true
-- name: HTTP-103.244.243.155:3128
-  type: http
-  server: 103.244.243.155
-  port: 3128
-  udp: true
-- name: HTTP-41.220.22.7:80
-  type: http
-  server: 41.220.22.7
-  port: 80
-  udp: true
-- name: HTTP-197.221.240.178:80
-  type: http
-  server: 197.221.240.178
-  port: 80
-  udp: true
-- name: HTTP-165.154.162.73:8888
-  type: http
-  server: 165.154.162.73
-  port: 8888
-  udp: true
-- name: HTTP-200.70.35.2:8080
-  type: http
-  server: 200.70.35.2
-  port: 8080
-  udp: true
-- name: HTTP-41.33.60.42:8081
-  type: http
-  server: 41.33.60.42
-  port: 8081
-  udp: true
-- name: HTTP-196.1.93.16:80
-  type: http
-  server: 196.1.93.16
-  port: 80
-  udp: true
-- name: HTTP-198.244.254.77:3128
-  type: http
-  server: 198.244.254.77
-  port: 3128
-  udp: true
-- name: HTTP-43.161.205.36:80
-  type: http
-  server: 43.161.205.36
-  port: 80
-  udp: true
-- name: HTTP-27.69.70.18:2033
-  type: http
-  server: 27.69.70.18
-  port: 2033
-  udp: true
-- name: HTTP-41.222.158.25:8080
-  type: http
-  server: 41.222.158.25
-  port: 8080
-  udp: true
-- name: HTTP-180.191.142.241:8081
-  type: http
-  server: 180.191.142.241
-  port: 8081
-  udp: true
-- name: HTTP-103.153.83.47:8080
-  type: http
-  server: 103.153.83.47
-  port: 8080
-  udp: true
-- name: HTTP-167.71.245.33:3128
-  type: http
-  server: 167.71.245.33
-  port: 3128
-  udp: true
-- name: HTTP-38.158.83.241:999
-  type: http
-  server: 38.158.83.241
-  port: 999
-  udp: true
-- name: HTTP-43.246.208.159:3128
-  type: http
-  server: 43.246.208.159
-  port: 3128
-  udp: true
-- name: HTTP-38.226.251.66:999
-  type: http
-  server: 38.226.251.66
-  port: 999
-  udp: true
-- name: HTTP-41.33.203.238:1975
-  type: http
-  server: 41.33.203.238
-  port: 1975
-  udp: true
-- name: HTTP-190.122.185.170:999
-  type: http
-  server: 190.122.185.170
-  port: 999
-  udp: true
-- name: HTTP-162.243.49.27:3128
-  type: http
-  server: 162.243.49.27
-  port: 3128
-  udp: true
-- name: HTTP-122.160.30.99:80
-  type: http
-  server: 122.160.30.99
-  port: 80
-  udp: true
-- name: HTTP-34.43.46.91:80
-  type: http
-  server: 34.43.46.91
-  port: 80
-  udp: true
-- name: HTTP-197.248.75.221:8105
-  type: http
-  server: 197.248.75.221
-  port: 8105
-  udp: true
-- name: HTTP-201.165.164.22:999
-  type: http
-  server: 201.165.164.22
-  port: 999
-  udp: true
-- name: HTTP-91.107.186.23:8081
-  type: http
-  server: 91.107.186.23
-  port: 8081
-  udp: true
-- name: HTTP-108.170.12.14:80
-  type: http
-  server: 108.170.12.14
-  port: 80
-  udp: true
-- name: HTTP-103.165.41.114:3128
+- name: HTTP-24-103.165.41.114:3128
   type: http
   server: 103.165.41.114
   port: 3128
-  udp: true
-- name: HTTP-204.157.171.42:8080
+- name: HTTP-25-93.188.80.28:3128
   type: http
-  server: 204.157.171.42
-  port: 8080
-  udp: true
-- name: HTTP-82.152.163.179:80
-  type: http
-  server: 82.152.163.179
-  port: 80
-  udp: true
-- name: HTTP-91.210.117.184:8080
-  type: http
-  server: 91.210.117.184
-  port: 8080
-  udp: true
-- name: HTTP-187.250.1.203:999
-  type: http
-  server: 187.250.1.203
-  port: 999
-  udp: true
-- name: HTTP-217.162.8.134:80
-  type: http
-  server: 217.162.8.134
-  port: 80
-  udp: true
-- name: HTTP-42.112.14.230:2087
-  type: http
-  server: 42.112.14.230
-  port: 2087
-  udp: true
-- name: HTTP-186.96.111.214:999
-  type: http
-  server: 186.96.111.214
-  port: 999
-  udp: true
-- name: HTTP-113.160.37.152:53281
-  type: http
-  server: 113.160.37.152
-  port: 53281
-  udp: true
-- name: HTTP-134.209.29.120:3128
-  type: http
-  server: 134.209.29.120
+  server: 93.188.80.28
   port: 3128
-  udp: true
-- name: HTTP-104.168.132.89:3128
+- name: HTTP-26-180.253.136.127:8080
   type: http
-  server: 104.168.132.89
+  server: 180.253.136.127
+  port: 8080
+- name: HTTP-27-89.216.117.200:3128
+  type: http
+  server: 89.216.117.200
   port: 3128
-  udp: true
-- name: HTTP-124.106.122.97:8086
+- name: HTTP-28-154.0.157.196:8080
   type: http
-  server: 124.106.122.97
-  port: 8086
-  udp: true
-- name: HTTP-103.18.78.229:8080
-  type: http
-  server: 103.18.78.229
+  server: 154.0.157.196
   port: 8080
-  udp: true
-- name: SOCKS5-142.54.226.214:4145
-  type: socks5
-  server: 142.54.226.214
-  port: 4145
-  udp: true
-- name: SOCKS5-72.37.216.68:4145
-  type: socks5
-  server: 72.37.216.68
-  port: 4145
-  udp: true
-- name: SOCKS5-8.40.19.147:1080
-  type: socks5
-  server: 8.40.19.147
-  port: 1080
-  udp: true
-- name: SOCKS5-98.178.72.21:10919
-  type: socks5
-  server: 98.178.72.21
-  port: 10919
-  udp: true
-- name: SOCKS5-199.58.184.97:4145
-  type: socks5
-  server: 199.58.184.97
-  port: 4145
-  udp: true
-- name: SOCKS5-192.111.139.163:19404
-  type: socks5
-  server: 192.111.139.163
-  port: 19404
-  udp: true
-- name: HTTP-1.20.101.19:443
+- name: HTTP-29-182.253.109.187:8080
   type: http
-  server: 1.20.101.19
-  port: 443
-  udp: true
-- name: HTTP-110.39.173.100:8080
-  type: http
-  server: 110.39.173.100
+  server: 182.253.109.187
   port: 8080
-  udp: true
-- name: SOCKS5-111.119.162.248:10928
-  type: socks5
-  server: 111.119.162.248
-  port: 10928
-  udp: true
-- name: SOCKS5-93.100.74.173:8088
-  type: socks5
-  server: 93.100.74.173
-  port: 8088
-  udp: true
-- name: SOCKS5-124.248.177.44:1080
-  type: socks5
-  server: 124.248.177.44
-  port: 1080
-  udp: true
-- name: SOCKS5-98.191.0.37:4145
-  type: socks5
-  server: 98.191.0.37
-  port: 4145
-  udp: true
-- name: SOCKS5-160.251.176.185:1080
-  type: socks5
-  server: 160.251.176.185
-  port: 1080
-  udp: true
-- name: SOCKS5-192.252.209.155:14455
-  type: socks5
-  server: 192.252.209.155
-  port: 14455
-  udp: true
-- name: SOCKS5-72.205.0.67:4145
-  type: socks5
-  server: 72.205.0.67
-  port: 4145
-  udp: true
-- name: SOCKS5-45.74.31.40:4017
-  type: socks5
-  server: 45.74.31.40
-  port: 4017
-  udp: true
-- name: SOCKS5-66.252.54.34:1080
-  type: socks5
-  server: 66.252.54.34
-  port: 1080
-  udp: true
-- name: SOCKS5-185.247.141.86:1080
-  type: socks5
-  server: 185.247.141.86
-  port: 1080
-  udp: true
-- name: SOCKS5-98.175.31.222:4145
-  type: socks5
-  server: 98.175.31.222
-  port: 4145
-  udp: true
-- name: SOCKS5-220.158.232.118:1080
-  type: socks5
-  server: 220.158.232.118
-  port: 1080
-  udp: true
-- name: SOCKS5-192.252.215.5:16137
-  type: socks5
-  server: 192.252.215.5
-  port: 16137
-  udp: true
-- name: SOCKS5-184.178.172.14:4145
-  type: socks5
-  server: 184.178.172.14
-  port: 4145
-  udp: true
-- name: SOCKS5-45.61.188.134:44499
-  type: socks5
-  server: 45.61.188.134
-  port: 44499
-  udp: true
-- name: SOCKS5-103.240.68.154:1080
-  type: socks5
-  server: 103.240.68.154
-  port: 1080
-  udp: true
-- name: SOCKS5-184.170.248.5:4145
-  type: socks5
-  server: 184.170.248.5
-  port: 4145
-  udp: true
-- name: SOCKS5-174.75.211.222:4145
-  type: socks5
-  server: 174.75.211.222
-  port: 4145
-  udp: true
-- name: SOCKS5-103.125.148.146:1080
-  type: socks5
+- name: HTTP-30-206.135.12.148:999
+  type: http
+  server: 206.135.12.148
+  port: 999
+- name: HTTP-31-182.53.197.41:3128
+  type: http
+  server: 182.53.197.41
+  port: 3128
+- name: HTTP-32-201.222.50.218:80
+  type: http
+  server: 201.222.50.218
+  port: 80
+- name: HTTP-33-182.176.164.41:8080
+  type: http
+  server: 182.176.164.41
+  port: 8080
+- name: HTTP-34-180.190.80.200:3128
+  type: http
+  server: 180.190.80.200
+  port: 3128
+- name: HTTP-35-102.0.13.38:8080
+  type: http
+  server: 102.0.13.38
+  port: 8080
+- name: HTTP-36-82.86.112.48:999
+  type: http
+  server: 82.86.112.48
+  port: 999
+- name: HTTP-37-188.119.98.126:9999
+  type: http
+  server: 188.119.98.126
+  port: 9999
+- name: HTTP-38-103.24.215.165:8080
+  type: http
+  server: 103.24.215.165
+  port: 8080
+- name: HTTP-39-143.0.203.173:8080
+  type: http
+  server: 143.0.203.173
+  port: 8080
+- name: HTTP-40-181.209.118.254:999
+  type: http
+  server: 181.209.118.254
+  port: 999
+- name: HTTP-41-43.251.253.40:8080
+  type: http
+  server: 43.251.253.40
+  port: 8080
+- name: HTTP-42-182.16.171.230:8080
+  type: http
+  server: 182.16.171.230
+  port: 8080
+- name: HTTP-43-174.138.119.88:80
+  type: http
+  server: 174.138.119.88
+  port: 80
+- name: HTTP-44-77.242.177.57:3128
+  type: http
+  server: 77.242.177.57
+  port: 3128
+- name: HTTP-45-102.244.78.61:8083
+  type: http
+  server: 102.244.78.61
+  port: 8083
+- name: HTTP-46-103.46.11.129:8090
+  type: http
+  server: 103.46.11.129
+  port: 8090
+- name: HTTP-47-187.190.58.152:8081
+  type: http
+  server: 187.190.58.152
+  port: 8081
+- name: HTTP-48-14.177.151.158:3128
+  type: http
+  server: 14.177.151.158
+  port: 3128
+- name: HTTP-49-185.135.69.34:80
+  type: http
+  server: 185.135.69.34
+  port: 80
+- name: HTTP-50-201.4.64.248:8080
+  type: http
+  server: 201.4.64.248
+  port: 8080
+- name: HTTP-51-49.228.45.227:8080
+  type: http
+  server: 49.228.45.227
+  port: 8080
+- name: HTTP-52-103.125.148.146:3128
+  type: http
   server: 103.125.148.146
-  port: 1080
-  udp: true
-- name: SOCKS5-68.71.243.14:4145
-  type: socks5
-  server: 68.71.243.14
-  port: 4145
-  udp: true
-- name: SOCKS5-184.181.217.201:4145
-  type: socks5
-  server: 184.181.217.201
-  port: 4145
-  udp: true
-- name: SOCKS5-184.185.2.12:4145
-  type: socks5
-  server: 184.185.2.12
-  port: 4145
-  udp: true
-- name: SOCKS5-174.77.111.197:4145
-  type: socks5
-  server: 174.77.111.197
-  port: 4145
-  udp: true
-- name: SOCKS5-192.252.216.81:4145
-  type: socks5
-  server: 192.252.216.81
-  port: 4145
-  udp: true
-- name: SOCKS5-219.79.192.18:5001
-  type: socks5
-  server: 219.79.192.18
-  port: 5001
-  udp: true
-- name: SOCKS5-74.119.147.209:4145
-  type: socks5
-  server: 74.119.147.209
-  port: 4145
-  udp: true
-- name: SOCKS5-142.54.228.193:4145
-  type: socks5
-  server: 142.54.228.193
-  port: 4145
-  udp: true
-- name: SOCKS5-68.71.247.130:4145
-  type: socks5
-  server: 68.71.247.130
-  port: 4145
-  udp: true
-- name: SOCKS5-103.136.107.70:1080
-  type: socks5
-  server: 103.136.107.70
-  port: 1080
-  udp: true
-- name: SOCKS5-149.40.242.118:1080
-  type: socks5
-  server: 149.40.242.118
-  port: 1080
-  udp: true
+  port: 3128
+- name: HTTP-53-193.255.128.44:80
+  type: http
+  server: 193.255.128.44
+  port: 80
+- name: HTTP-54-34.122.187.196:80
+  type: http
+  server: 34.122.187.196
+  port: 80
+- name: HTTP-55-193.255.128.10:80
+  type: http
+  server: 193.255.128.10
+  port: 80
+- name: HTTP-56-193.255.128.151:80
+  type: http
+  server: 193.255.128.151
+  port: 80
+- name: HTTP-57-193.255.128.179:80
+  type: http
+  server: 193.255.128.179
+  port: 80
+- name: HTTP-58-193.255.128.130:80
+  type: http
+  server: 193.255.128.130
+  port: 80
+- name: HTTP-59-193.255.128.115:80
+  type: http
+  server: 193.255.128.115
+  port: 80
+- name: HTTP-60-103.166.33.88:8088
+  type: http
+  server: 103.166.33.88
+  port: 8088
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - DIRECT
-  - SOCKS5-1
-  - HTTP-2
-  - HTTP-4
-  - SOCKS5-6
-  - HTTP-8
-  - SOCKS5-7
-  - SOCKS5-9
-  - D🔴🇺🇸hos[🎬🐙]_dokng.com_4e17894f
-  - 🇹🇭TH_1|219KB/s|R002-260618 [adb3477e8887]
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - D🔴🇹🇭hos_dokng.com_5acf8d13
-  - D🔴🇹🇭hos_dokng.com_18746d5d
-  - '75'
-  - '77'
-  - '74'
-  - '76'
-  - '95'
-  - '97'
-  - '111'
-  - '[ermaozi#036] 🇺🇸US_3|2.2MB/s'
-  - '[ermaozi#044] 🇲🇽MX_1|2.5MB/s'
-  - '[ermaozi#037] 🇮🇹IT_10|1.2MB/s'
-  - '[ermaozi#065] 🇳🇱NL_14|1.2MB/s'
-  - KR - zhuhai.uk 02
-  - '[ermaozi#069] 🇺🇸US_12|1.1MB/s'
-  - JP - zhuhai.uk
-  - MX - zhuhai.uk
-  - SG - zhuhai.uk
-  - TH - zhuhai.uk
-  - '[zhuhaiuk#024] VN - zhuhai.uk'
-  - '[zhuhaiuk#025] TH - zhuhai.uk'
-  - '[ermaozi#043] 🇮🇩ID_1|2.0MB/s'
-  - '[ermaozi#064] 🇮🇩ID_2|1.3MB/s'
-  - SOCKS5-5
-  - HTTP-10
-  - 🇺🇸 065  | ⬇️ 7KB/s
-  - 🇳🇱 047  | ⬇️ 3KB/s
-  - HTTP-154.53.61.174:3128
-  - HTTP-43.128.144.133:18080
-  - HTTP-103.244.243.155:3128
-  - HTTP-41.220.22.7:80
-  - HTTP-197.221.240.178:80
-  - HTTP-165.154.162.73:8888
-  - HTTP-200.70.35.2:8080
-  - HTTP-41.33.60.42:8081
-  - HTTP-196.1.93.16:80
-  - HTTP-198.244.254.77:3128
-  - HTTP-43.161.205.36:80
-  - HTTP-27.69.70.18:2033
-  - HTTP-41.222.158.25:8080
-  - HTTP-180.191.142.241:8081
-  - HTTP-103.153.83.47:8080
-  - HTTP-167.71.245.33:3128
-  - HTTP-38.158.83.241:999
-  - HTTP-43.246.208.159:3128
-  - HTTP-38.226.251.66:999
-  - HTTP-41.33.203.238:1975
-  - HTTP-190.122.185.170:999
-  - HTTP-162.243.49.27:3128
-  - HTTP-122.160.30.99:80
-  - HTTP-34.43.46.91:80
-  - HTTP-197.248.75.221:8105
-  - HTTP-201.165.164.22:999
-  - HTTP-91.107.186.23:8081
-  - HTTP-108.170.12.14:80
-  - HTTP-103.165.41.114:3128
-  - HTTP-204.157.171.42:8080
-  - HTTP-82.152.163.179:80
-  - HTTP-91.210.117.184:8080
-  - HTTP-187.250.1.203:999
-  - HTTP-217.162.8.134:80
-  - HTTP-42.112.14.230:2087
-  - HTTP-186.96.111.214:999
-  - HTTP-113.160.37.152:53281
-  - HTTP-134.209.29.120:3128
-  - HTTP-104.168.132.89:3128
-  - HTTP-124.106.122.97:8086
-  - HTTP-103.18.78.229:8080
-  - SOCKS5-142.54.226.214:4145
-  - SOCKS5-72.37.216.68:4145
-  - SOCKS5-8.40.19.147:1080
-  - SOCKS5-98.178.72.21:10919
-  - SOCKS5-199.58.184.97:4145
-  - SOCKS5-192.111.139.163:19404
-  - HTTP-1.20.101.19:443
-  - HTTP-110.39.173.100:8080
-  - SOCKS5-111.119.162.248:10928
-  - SOCKS5-93.100.74.173:8088
-  - SOCKS5-124.248.177.44:1080
-  - SOCKS5-98.191.0.37:4145
-  - SOCKS5-160.251.176.185:1080
-  - SOCKS5-192.252.209.155:14455
-  - SOCKS5-72.205.0.67:4145
-  - SOCKS5-45.74.31.40:4017
-  - SOCKS5-66.252.54.34:1080
-  - SOCKS5-185.247.141.86:1080
-  - SOCKS5-98.175.31.222:4145
-  - SOCKS5-220.158.232.118:1080
-  - SOCKS5-192.252.215.5:16137
-  - SOCKS5-184.178.172.14:4145
-  - SOCKS5-45.61.188.134:44499
-  - SOCKS5-103.240.68.154:1080
-  - SOCKS5-184.170.248.5:4145
-  - SOCKS5-174.75.211.222:4145
-  - SOCKS5-103.125.148.146:1080
-  - SOCKS5-68.71.243.14:4145
-  - SOCKS5-184.181.217.201:4145
-  - SOCKS5-184.185.2.12:4145
-  - SOCKS5-174.77.111.197:4145
-  - SOCKS5-192.252.216.81:4145
-  - SOCKS5-219.79.192.18:5001
-  - SOCKS5-74.119.147.209:4145
-  - SOCKS5-142.54.228.193:4145
-  - SOCKS5-68.71.247.130:4145
-  - SOCKS5-103.136.107.70:1080
-  - SOCKS5-149.40.242.118:1080
+  - HTTP-01-195.114.209.50:80
+  - HTTP-02-64.188.29.191:8080
+  - HTTP-03-194.150.110.134:80
+  - HTTP-04-137.66.1.45:80
+  - HTTP-05-203.19.38.114:1080
+  - HTTP-06-206.189.77.238:3128
+  - HTTP-07-91.107.248.7:80
+  - HTTP-08-85.137.90.190:80
+  - HTTP-09-163.172.167.48:80
+  - HTTP-10-20.235.56.94:8080
+  - SOCKS5-11-183.106.215.208:1080
+  - HTTP-12-157.100.63.247:999
+  - HTTP-13-203.18.159.164:80
+  - HTTP-14-102.244.78.61:8084
+  - HTTP-15-103.244.243.155:3128
+  - HTTP-16-47.52.223.161:5872
+  - HTTP-17-167.99.236.14:80
+  - HTTP-18-80.74.54.148:3128
+  - HTTP-19-43.161.205.36:80
+  - HTTP-20-45.65.137.218:999
+  - HTTP-21-90.156.160.234:3128
+  - HTTP-22-51.75.206.209:80
+  - HTTP-23-181.78.94.45:999
+  - HTTP-24-103.165.41.114:3128
+  - HTTP-25-93.188.80.28:3128
+  - HTTP-26-180.253.136.127:8080
+  - HTTP-27-89.216.117.200:3128
+  - HTTP-28-154.0.157.196:8080
+  - HTTP-29-182.253.109.187:8080
+  - HTTP-30-206.135.12.148:999
+  - HTTP-31-182.53.197.41:3128
+  - HTTP-32-201.222.50.218:80
+  - HTTP-33-182.176.164.41:8080
+  - HTTP-34-180.190.80.200:3128
+  - HTTP-35-102.0.13.38:8080
+  - HTTP-36-82.86.112.48:999
+  - HTTP-37-188.119.98.126:9999
+  - HTTP-38-103.24.215.165:8080
+  - HTTP-39-143.0.203.173:8080
+  - HTTP-40-181.209.118.254:999
+  - HTTP-41-43.251.253.40:8080
+  - HTTP-42-182.16.171.230:8080
+  - HTTP-43-174.138.119.88:80
+  - HTTP-44-77.242.177.57:3128
+  - HTTP-45-102.244.78.61:8083
+  - HTTP-46-103.46.11.129:8090
+  - HTTP-47-187.190.58.152:8081
+  - HTTP-48-14.177.151.158:3128
+  - HTTP-49-185.135.69.34:80
+  - HTTP-50-201.4.64.248:8080
+  - HTTP-51-49.228.45.227:8080
+  - HTTP-52-103.125.148.146:3128
+  - HTTP-53-193.255.128.44:80
+  - HTTP-54-34.122.187.196:80
+  - HTTP-55-193.255.128.10:80
+  - HTTP-56-193.255.128.151:80
+  - HTTP-57-193.255.128.179:80
+  - HTTP-58-193.255.128.130:80
+  - HTTP-59-193.255.128.115:80
+  - HTTP-60-103.166.33.88:8088
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - SOCKS5-1
-  - HTTP-2
-  - HTTP-4
-  - SOCKS5-6
-  - HTTP-8
-  - SOCKS5-7
-  - SOCKS5-9
-  - D🔴🇺🇸hos[🎬🐙]_dokng.com_4e17894f
-  - 🇹🇭TH_1|219KB/s|R002-260618 [adb3477e8887]
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - D🔴🇹🇭hos_dokng.com_5acf8d13
-  - D🔴🇹🇭hos_dokng.com_18746d5d
-  - '75'
-  - '77'
-  - '74'
-  - '76'
-  - '95'
-  - '97'
-  - '111'
-  - '[ermaozi#036] 🇺🇸US_3|2.2MB/s'
-  - '[ermaozi#044] 🇲🇽MX_1|2.5MB/s'
-  - '[ermaozi#037] 🇮🇹IT_10|1.2MB/s'
-  - '[ermaozi#065] 🇳🇱NL_14|1.2MB/s'
-  - KR - zhuhai.uk 02
-  - '[ermaozi#069] 🇺🇸US_12|1.1MB/s'
-  - JP - zhuhai.uk
-  - MX - zhuhai.uk
-  - SG - zhuhai.uk
-  - TH - zhuhai.uk
-  - '[zhuhaiuk#024] VN - zhuhai.uk'
-  - '[zhuhaiuk#025] TH - zhuhai.uk'
-  - '[ermaozi#043] 🇮🇩ID_1|2.0MB/s'
-  - '[ermaozi#064] 🇮🇩ID_2|1.3MB/s'
-  - SOCKS5-5
-  - HTTP-10
-  - 🇺🇸 065  | ⬇️ 7KB/s
-  - 🇳🇱 047  | ⬇️ 3KB/s
-  - HTTP-154.53.61.174:3128
-  - HTTP-43.128.144.133:18080
-  - HTTP-103.244.243.155:3128
-  - HTTP-41.220.22.7:80
-  - HTTP-197.221.240.178:80
-  - HTTP-165.154.162.73:8888
-  - HTTP-200.70.35.2:8080
-  - HTTP-41.33.60.42:8081
-  - HTTP-196.1.93.16:80
-  - HTTP-198.244.254.77:3128
-  - HTTP-43.161.205.36:80
-  - HTTP-27.69.70.18:2033
-  - HTTP-41.222.158.25:8080
-  - HTTP-180.191.142.241:8081
-  - HTTP-103.153.83.47:8080
-  - HTTP-167.71.245.33:3128
-  - HTTP-38.158.83.241:999
-  - HTTP-43.246.208.159:3128
-  - HTTP-38.226.251.66:999
-  - HTTP-41.33.203.238:1975
-  - HTTP-190.122.185.170:999
-  - HTTP-162.243.49.27:3128
-  - HTTP-122.160.30.99:80
-  - HTTP-34.43.46.91:80
-  - HTTP-197.248.75.221:8105
-  - HTTP-201.165.164.22:999
-  - HTTP-91.107.186.23:8081
-  - HTTP-108.170.12.14:80
-  - HTTP-103.165.41.114:3128
-  - HTTP-204.157.171.42:8080
-  - HTTP-82.152.163.179:80
-  - HTTP-91.210.117.184:8080
-  - HTTP-187.250.1.203:999
-  - HTTP-217.162.8.134:80
-  - HTTP-42.112.14.230:2087
-  - HTTP-186.96.111.214:999
-  - HTTP-113.160.37.152:53281
-  - HTTP-134.209.29.120:3128
-  - HTTP-104.168.132.89:3128
-  - HTTP-124.106.122.97:8086
-  - HTTP-103.18.78.229:8080
-  - SOCKS5-142.54.226.214:4145
-  - SOCKS5-72.37.216.68:4145
-  - SOCKS5-8.40.19.147:1080
-  - SOCKS5-98.178.72.21:10919
-  - SOCKS5-199.58.184.97:4145
-  - SOCKS5-192.111.139.163:19404
-  - HTTP-1.20.101.19:443
-  - HTTP-110.39.173.100:8080
-  - SOCKS5-111.119.162.248:10928
-  - SOCKS5-93.100.74.173:8088
-  - SOCKS5-124.248.177.44:1080
-  - SOCKS5-98.191.0.37:4145
-  - SOCKS5-160.251.176.185:1080
-  - SOCKS5-192.252.209.155:14455
-  - SOCKS5-72.205.0.67:4145
-  - SOCKS5-45.74.31.40:4017
-  - SOCKS5-66.252.54.34:1080
-  - SOCKS5-185.247.141.86:1080
-  - SOCKS5-98.175.31.222:4145
-  - SOCKS5-220.158.232.118:1080
-  - SOCKS5-192.252.215.5:16137
-  - SOCKS5-184.178.172.14:4145
-  - SOCKS5-45.61.188.134:44499
-  - SOCKS5-103.240.68.154:1080
-  - SOCKS5-184.170.248.5:4145
-  - SOCKS5-174.75.211.222:4145
-  - SOCKS5-103.125.148.146:1080
-  - SOCKS5-68.71.243.14:4145
-  - SOCKS5-184.181.217.201:4145
-  - SOCKS5-184.185.2.12:4145
-  - SOCKS5-174.77.111.197:4145
-  - SOCKS5-192.252.216.81:4145
-  - SOCKS5-219.79.192.18:5001
-  - SOCKS5-74.119.147.209:4145
-  - SOCKS5-142.54.228.193:4145
-  - SOCKS5-68.71.247.130:4145
-  - SOCKS5-103.136.107.70:1080
-  - SOCKS5-149.40.242.118:1080
+  - HTTP-01-195.114.209.50:80
+  - HTTP-02-64.188.29.191:8080
+  - HTTP-03-194.150.110.134:80
+  - HTTP-04-137.66.1.45:80
+  - HTTP-05-203.19.38.114:1080
+  - HTTP-06-206.189.77.238:3128
+  - HTTP-07-91.107.248.7:80
+  - HTTP-08-85.137.90.190:80
+  - HTTP-09-163.172.167.48:80
+  - HTTP-10-20.235.56.94:8080
+  - SOCKS5-11-183.106.215.208:1080
+  - HTTP-12-157.100.63.247:999
+  - HTTP-13-203.18.159.164:80
+  - HTTP-14-102.244.78.61:8084
+  - HTTP-15-103.244.243.155:3128
+  - HTTP-16-47.52.223.161:5872
+  - HTTP-17-167.99.236.14:80
+  - HTTP-18-80.74.54.148:3128
+  - HTTP-19-43.161.205.36:80
+  - HTTP-20-45.65.137.218:999
+  - HTTP-21-90.156.160.234:3128
+  - HTTP-22-51.75.206.209:80
+  - HTTP-23-181.78.94.45:999
+  - HTTP-24-103.165.41.114:3128
+  - HTTP-25-93.188.80.28:3128
+  - HTTP-26-180.253.136.127:8080
+  - HTTP-27-89.216.117.200:3128
+  - HTTP-28-154.0.157.196:8080
+  - HTTP-29-182.253.109.187:8080
+  - HTTP-30-206.135.12.148:999
+  - HTTP-31-182.53.197.41:3128
+  - HTTP-32-201.222.50.218:80
+  - HTTP-33-182.176.164.41:8080
+  - HTTP-34-180.190.80.200:3128
+  - HTTP-35-102.0.13.38:8080
+  - HTTP-36-82.86.112.48:999
+  - HTTP-37-188.119.98.126:9999
+  - HTTP-38-103.24.215.165:8080
+  - HTTP-39-143.0.203.173:8080
+  - HTTP-40-181.209.118.254:999
+  - HTTP-41-43.251.253.40:8080
+  - HTTP-42-182.16.171.230:8080
+  - HTTP-43-174.138.119.88:80
+  - HTTP-44-77.242.177.57:3128
+  - HTTP-45-102.244.78.61:8083
+  - HTTP-46-103.46.11.129:8090
+  - HTTP-47-187.190.58.152:8081
+  - HTTP-48-14.177.151.158:3128
+  - HTTP-49-185.135.69.34:80
+  - HTTP-50-201.4.64.248:8080
+  - HTTP-51-49.228.45.227:8080
+  - HTTP-52-103.125.148.146:3128
+  - HTTP-53-193.255.128.44:80
+  - HTTP-54-34.122.187.196:80
+  - HTTP-55-193.255.128.10:80
+  - HTTP-56-193.255.128.151:80
+  - HTTP-57-193.255.128.179:80
+  - HTTP-58-193.255.128.130:80
+  - HTTP-59-193.255.128.115:80
+  - HTTP-60-103.166.33.88:8088
 rules:
+- DOMAIN-SUFFIX,google.com,节点选择
+- DOMAIN-SUFFIX,youtube.com,节点选择
+- DOMAIN-SUFFIX,github.com,节点选择
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
