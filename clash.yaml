@@ -24,3 +24,767 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
+- name: D🔴🇺🇸hos_dokng.com_034ba6dd
+  type: socks5
+  server: 216.132.114.27
+  port: 62000
+  username: JzufiJ62
+  password: 75bPoRcB
+- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69
+  type: http
+  server: 138.199.35.200
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_2|152KB/s [fe68ba92b4d7]
+  type: http
+  server: 129.153.93.183
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: ❓Other_14|254KB/s|R002-260618 [00c07efbc245]
+  type: http
+  server: 161.129.60.66
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪DE_9|280KB/s|R002-260618 [7ec67a8bbbaa]
+  type: http
+  server: 87.249.132.97
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪DE_3|1022KB/s|R002-260618 [a8379b384075]
+  type: http
+  server: 158.173.154.4
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇬🇧GB_3|214KB/s|R002-260618 [6fc5999fbc63]
+  type: http
+  server: 84.233.178.33
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d
+  type: http
+  server: 138.199.35.206
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇱NL_12|116KB/s|R002-260618 [920854892a75]
+  type: http
+  server: 84.17.47.150
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇬🇧GB_2|1.0MB/s|R002-260618 [b402a03388fc]
+  type: http
+  server: 37.120.233.18
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: ❓Other_9|425KB/s|R002-260618 [b2efde442758]
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪DE_2|301KB/s|R002-260618 [7ec6ac94817b]
+  type: http
+  server: 193.233.75.115
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇳🇱NL_9|264KB/s|R002-260618 [ecbc8201cfbb]
+  type: http
+  server: 84.17.47.149
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
+  type: http
+  server: 84.17.47.148
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇦🇹AT_1|92KB/s|R002-260618 [88bac68f21ae]
+  type: http
+  server: 146.70.244.18
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df2b9dfe
+  type: http
+  server: 138.199.35.201
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇵🇱PL_1|771KB/s|R002-260618 [80541f765822]
+  type: http
+  server: 37.120.156.34
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: 🇩🇪DE_8|69KB/s|P002-260618 [ce8a27ac7625]
+  type: http
+  server: 213.177.229.161
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: ❓Other_12|72KB/s|R002-260618 [8cb2eac891d2]
+  type: http
+  server: 169.150.248.17
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
+  type: http
+  server: 84.17.47.146
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  type: http
+  server: 84.17.47.123
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: GB_speednode_0008
+  type: http
+  server: 212.102.63.31
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5e718bf2
+  type: http
+  server: 193.176.84.26
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06
+  type: http
+  server: 198.44.135.19
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
+  type: http
+  server: 193.176.84.25
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴RO_2|206KB/s|R002-260618 [1c60bd1e9888]
+  type: http
+  server: 193.176.84.35
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 45.150.164.18
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 04
+  type: http
+  server: 38.165.231.71
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴RO_1|180KB/s|R002-260618 [some]
+  type: http
+  server: 85.203.39.130
+  port: 443
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: DE - zhuhai.uk 03
+  type: http
+  server: 54.93.37.151
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴RO_3|120KB/s|R002-260618
+  type: http
+  server: 193.176.84.37
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇷🇴RO_4|150KB/s
+  type: http
+  server: 193.176.84.33
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇷🇴RO_5
+  type: http
+  server: 193.176.84.34
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇷🇴RO_6
+  type: http
+  server: 193.176.84.23
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: 🇷🇴RO_7
+  type: http
+  server: 193.176.84.39
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: AT - zhuhai.uk 02
+  type: http
+  server: 146.70.123.98
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 01
+  type: http
+  server: 149.88.96.12
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: PL - zhuhai.uk 02
+  type: http
+  server: 149.36.51.161
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 02
+  type: http
+  server: 149.36.51.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 03
+  type: http
+  server: 149.36.50.1
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴RO_8
+  type: http
+  server: 193.176.84.31
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: DE - zhuhai.uk 04
+  type: http
+  server: 158.173.154.1
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 01
+  type: http
+  server: 84.17.47.125
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 02
+  type: http
+  server: 84.17.47.147
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 03
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: BR - zhuhai.uk 01
+  type: http
+  server: 152.233.16.174
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: DE - zhuhai.uk 05
+  type: http
+  server: 158.173.154.5
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 04
+  type: http
+  server: 87.120.103.242
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 07
+  type: http
+  server: 198.44.157.19
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 05
+  type: http
+  server: 149.22.85.65
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 08
+  type: http
+  server: 138.199.35.211
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 06
+  type: http
+  server: 169.150.197.247
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09
+  type: http
+  server: 138.199.35.212
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 10
+  type: http
+  server: 38.95.111.226
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: fan.571589.xyz
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴RO_9
+  type: http
+  server: 193.176.84.24
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: US - zhuhai.uk 11
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: PL - zhuhai.uk 03
+  type: http
+  server: 37.120.156.18
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: SOCKS5-MX-144.225.47.68:42000
+  type: socks5
+  server: 144.225.47.68
+  port: 42000
+  username: DJy1T0dt
+  password: sZnD8GTz
+  udp: true
+- name: Other - zhuhai.uk 07
+  type: http
+  server: 137.175.22.41
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: AT - zhuhai.uk 03
+  type: http
+  server: 146.70.221.18
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: SOCKS5-72.57.228.30:62000
+  type: socks5
+  server: 72.57.228.30
+  port: 62000
+  username: someuser
+  password: somepass
+- name: Other - zhuhai.uk 08
+  type: http
+  server: 89.150.35.94
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: SOCKS5-72.57.228.87:62000
+  type: socks5
+  server: 72.57.228.87
+  port: 62000
+- name: Other - zhuhai.uk 09
+  type: http
+  server: 151.115.54.133
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴RO_10
+  type: http
+  server: 193.176.84.36
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: Other - zhuhai.uk 10
+  type: http
+  server: 185.225.28.50
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 🇷🇴RO_11
+  type: http
+  server: 193.176.84.40
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: DE - zhuhai.uk 06
+  type: http
+  server: 158.173.154.3
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 11
+  type: http
+  server: 109.204.88.17
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: HTTP-119.28.24.235:3128
+  type: http
+  server: 119.28.24.235
+  port: 3128
+- name: Other - zhuhai.uk 12
+  type: http
+  server: 46.199.75.105
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: Other - zhuhai.uk 13
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: SOCKS5-202.155.99.222:62000
+  type: socks5
+  server: 202.155.99.222
+  port: 62000
+- name: SOCKS5-144.225.47.8:42000
+  type: socks5
+  server: 144.225.47.8
+  port: 42000
+  username: DJy1T0dt
+  password: sZnD8GTz
+- name: fan.587475.xyz
+  type: http
+  server: fan.587475.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: SOCKS5-151.246.109.86:42000
+  type: socks5
+  server: 151.246.109.86
+  port: 42000
+- name: SOCKS5-87.84.49.245:62000
+  type: socks5
+  server: 87.84.49.245
+  port: 62000
+- name: SOCKS5-103.248.150.50:42000
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+- name: SOCKS5-103.248.150.238:42000
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+- name: HTTP-102.244.78.61:8090
+  type: http
+  server: 102.244.78.61
+  port: 8090
+- name: SOCKS5-2.26.204.46:31003
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+- name: SOCKS5-66.80.2.252:62000
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+- name: SOCKS5-47.242.19.215:8899
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+- name: SOCKS5-103.14.164.202:42000
+  type: socks5
+  server: 103.14.164.202
+  port: 42000
+- name: SOCKS5-87.81.71.89:42000
+  type: socks5
+  server: 87.81.71.89
+  port: 42000
+- name: SOCKS5-151.246.108.99:42000
+  type: socks5
+  server: 151.246.108.99
+  port: 42000
+- name: SOCKS5-45.201.36.125:62000
+  type: socks5
+  server: 45.201.36.125
+  port: 62000
+- name: SOCKS5-69.16.157.244:1080
+  type: socks5
+  server: 69.16.157.244
+  port: 1080
+- name: SOCKS5-5.255.123.162:1080
+  type: socks5
+  server: 5.255.123.162
+  port: 1080
+- name: SOCKS5-87.84.49.206:62000
+  type: socks5
+  server: 87.84.49.206
+  port: 62000
+- name: SOCKS5-121.169.46.116:1090
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+- name: SOCKS5-104.168.249.36:1080
+  type: socks5
+  server: 104.168.249.36
+  port: 1080
+  username: test123
+  password: test123
+proxy-groups:
+- name: 节点选择
+  type: select
+  proxies:
+  - 自动选择
+  - U⚪🏳️ukn_dokng.com_016d9dc7
+  - 🇫🇷FR_3|748KB/s|R002-260618 [11547d29f85c]
+  - D🔴🇺🇸hos_dokng.com_034ba6dd
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69
+  - 🇺🇸US_2|152KB/s [fe68ba92b4d7]
+  - ❓Other_14|254KB/s|R002-260618 [00c07efbc245]
+  - 🇩🇪DE_9|280KB/s|R002-260618 [7ec67a8bbbaa]
+  - 🇩🇪DE_3|1022KB/s|R002-260618 [a8379b384075]
+  - 🇬🇧GB_3|214KB/s|R002-260618 [6fc5999fbc63]
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d
+  - 🇳🇱NL_12|116KB/s|R002-260618 [920854892a75]
+  - 🇬🇧GB_2|1.0MB/s|R002-260618 [b402a03388fc]
+  - ❓Other_9|425KB/s|R002-260618 [b2efde442758]
+  - 🇩🇪DE_2|301KB/s|R002-260618 [7ec6ac94817b]
+  - 🇳🇱NL_9|264KB/s|R002-260618 [ecbc8201cfbb]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
+  - 🇦🇹AT_1|92KB/s|R002-260618 [88bac68f21ae]
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df2b9dfe
+  - 🇵🇱PL_1|771KB/s|R002-260618 [80541f765822]
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6
+  - 🇩🇪DE_8|69KB/s|P002-260618 [ce8a27ac7625]
+  - ❓Other_12|72KB/s|R002-260618 [8cb2eac891d2]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - GB_speednode_0008
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5e718bf2
+  - US - zhuhai.uk 06
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
+  - 🇷🇴RO_2|206KB/s|R002-260618 [1c60bd1e9888]
+  - US - zhuhai.uk 05
+  - US - zhuhai.uk 04
+  - 🇷🇴RO_1|180KB/s|R002-260618 [some]
+  - DE - zhuhai.uk 03
+  - 🇷🇴RO_3|120KB/s|R002-260618
+  - 🇷🇴RO_4|150KB/s
+  - 🇷🇴RO_5
+  - 🇷🇴RO_6
+  - 🇷🇴RO_7
+  - AT - zhuhai.uk 02
+  - Other - zhuhai.uk 01
+  - PL - zhuhai.uk 02
+  - Other - zhuhai.uk 02
+  - Other - zhuhai.uk 03
+  - 🇷🇴RO_8
+  - DE - zhuhai.uk 04
+  - NL - zhuhai.uk 01
+  - NL - zhuhai.uk 02
+  - NL - zhuhai.uk 03
+  - BR - zhuhai.uk 01
+  - DE - zhuhai.uk 05
+  - Other - zhuhai.uk 04
+  - US - zhuhai.uk 07
+  - Other - zhuhai.uk 05
+  - US - zhuhai.uk 08
+  - Other - zhuhai.uk 06
+  - US - zhuhai.uk 09
+  - US - zhuhai.uk 10
+  - fan.571589.xyz
+  - 🇷🇴RO_9
+  - US - zhuhai.uk 11
+  - PL - zhuhai.uk 03
+  - SOCKS5-MX-144.225.47.68:42000
+  - Other - zhuhai.uk 07
+  - AT - zhuhai.uk 03
+  - SOCKS5-72.57.228.30:62000
+  - Other - zhuhai.uk 08
+  - SOCKS5-72.57.228.87:62000
+  - Other - zhuhai.uk 09
+  - 🇷🇴RO_10
+  - Other - zhuhai.uk 10
+  - 🇷🇴RO_11
+  - DE - zhuhai.uk 06
+  - Other - zhuhai.uk 11
+  - HTTP-119.28.24.235:3128
+  - Other - zhuhai.uk 12
+  - Other - zhuhai.uk 13
+  - SOCKS5-202.155.99.222:62000
+  - SOCKS5-144.225.47.8:42000
+  - fan.587475.xyz
+  - SOCKS5-151.246.109.86:42000
+  - SOCKS5-87.84.49.245:62000
+  - SOCKS5-103.248.150.50:42000
+  - SOCKS5-103.248.150.238:42000
+  - HTTP-102.244.78.61:8090
+  - SOCKS5-2.26.204.46:31003
+  - SOCKS5-66.80.2.252:62000
+  - SOCKS5-47.242.19.215:8899
+  - SOCKS5-103.14.164.202:42000
+  - SOCKS5-87.81.71.89:42000
+  - SOCKS5-151.246.108.99:42000
+  - SOCKS5-45.201.36.125:62000
+  - SOCKS5-69.16.157.244:1080
+  - SOCKS5-5.255.123.162:1080
+  - SOCKS5-87.84.49.206:62000
+  - SOCKS5-121.169.46.116:1090
+  - SOCKS5-104.168.249.36:1080
+  - DIRECT
+- name: 自动选择
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - U⚪🏳️ukn_dokng.com_016d9dc7
+  - 🇫🇷FR_3|748KB/s|R002-260618 [11547d29f85c]
+  - D🔴🇺🇸hos_dokng.com_034ba6dd
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69
+  - 🇺🇸US_2|152KB/s [fe68ba92b4d7]
+  - ❓Other_14|254KB/s|R002-260618 [00c07efbc245]
+  - 🇩🇪DE_9|280KB/s|R002-260618 [7ec67a8bbbaa]
+  - 🇩🇪DE_3|1022KB/s|R002-260618 [a8379b384075]
+  - 🇬🇧GB_3|214KB/s|R002-260618 [6fc5999fbc63]
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d
+  - 🇳🇱NL_12|116KB/s|R002-260618 [920854892a75]
+  - 🇬🇧GB_2|1.0MB/s|R002-260618 [b402a03388fc]
+  - ❓Other_9|425KB/s|R002-260618 [b2efde442758]
+  - 🇩🇪DE_2|301KB/s|R002-260618 [7ec6ac94817b]
+  - 🇳🇱NL_9|264KB/s|R002-260618 [ecbc8201cfbb]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
+  - 🇦🇹AT_1|92KB/s|R002-260618 [88bac68f21ae]
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df2b9dfe
+  - 🇵🇱PL_1|771KB/s|R002-260618 [80541f765822]
+  - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6
+  - 🇩🇪DE_8|69KB/s|P002-260618 [ce8a27ac7625]
+  - ❓Other_12|72KB/s|R002-260618 [8cb2eac891d2]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - GB_speednode_0008
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_5e718bf2
+  - US - zhuhai.uk 06
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
+  - 🇷🇴RO_2|206KB/s|R002-260618 [1c60bd1e9888]
+  - US - zhuhai.uk 05
+  - US - zhuhai.uk 04
+  - 🇷🇴RO_1|180KB/s|R002-260618 [some]
+  - DE - zhuhai.uk 03
+  - 🇷🇴RO_3|120KB/s|R002-260618
+  - 🇷🇴RO_4|150KB/s
+  - 🇷🇴RO_5
+  - 🇷🇴RO_6
+  - 🇷🇴RO_7
+  - AT - zhuhai.uk 02
+  - Other - zhuhai.uk 01
+  - PL - zhuhai.uk 02
+  - Other - zhuhai.uk 02
+  - Other - zhuhai.uk 03
+  - 🇷🇴RO_8
+  - DE - zhuhai.uk 04
+  - NL - zhuhai.uk 01
+  - NL - zhuhai.uk 02
+  - NL - zhuhai.uk 03
+  - BR - zhuhai.uk 01
+  - DE - zhuhai.uk 05
+  - Other - zhuhai.uk 04
+  - US - zhuhai.uk 07
+  - Other - zhuhai.uk 05
+  - US - zhuhai.uk 08
+  - Other - zhuhai.uk 06
+  - US - zhuhai.uk 09
+  - US - zhuhai.uk 10
+  - fan.571589.xyz
+  - 🇷🇴RO_9
+  - US - zhuhai.uk 11
+  - PL - zhuhai.uk 03
+  - SOCKS5-MX-144.225.47.68:42000
+  - Other - zhuhai.uk 07
+  - AT - zhuhai.uk 03
+  - SOCKS5-72.57.228.30:62000
+  - Other - zhuhai.uk 08
+  - SOCKS5-72.57.228.87:62000
+  - Other - zhuhai.uk 09
+  - 🇷🇴RO_10
+  - Other - zhuhai.uk 10
+  - 🇷🇴RO_11
+  - DE - zhuhai.uk 06
+  - Other - zhuhai.uk 11
+  - HTTP-119.28.24.235:3128
+  - Other - zhuhai.uk 12
+  - Other - zhuhai.uk 13
+  - SOCKS5-202.155.99.222:62000
+  - SOCKS5-144.225.47.8:42000
+  - fan.587475.xyz
+  - SOCKS5-151.246.109.86:42000
+  - SOCKS5-87.84.49.245:62000
+  - SOCKS5-103.248.150.50:42000
+  - SOCKS5-103.248.150.238:42000
+  - HTTP-102.244.78.61:8090
+  - SOCKS5-2.26.204.46:31003
+  - SOCKS5-66.80.2.252:62000
+  - SOCKS5-47.242.19.215:8899
+  - SOCKS5-103.14.164.202:42000
+  - SOCKS5-87.81.71.89:42000
+  - SOCKS5-151.246.108.99:42000
+  - SOCKS5-45.201.36.125:62000
+  - SOCKS5-69.16.157.244:1080
+  - SOCKS5-5.255.123.162:1080
+  - SOCKS5-87.84.49.206:62000
+  - SOCKS5-121.169.46.116:1090
+  - SOCKS5-104.168.249.36:1080
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,节点选择
