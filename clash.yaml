@@ -1,427 +1,416 @@
-port: 7890
-socks-port: 7891
-allow-lan: true
-mode: Rule
+mixed-port: 7890
+allow-lan: false
+mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: U⚪🇳🇱ukn[🎡️]_dokng.com_09a4d516
-  port: 1983
-  server: 194.36.188.167
-  type: http
-- name: A+🟢🇺🇸mob_dokng.com_67802e55
-  password: tta09q3b
+- name: SOCKS5-1
+  type: socks5
+  server: 216.132.114.27
   port: 62000
-  server: 23.230.200.136
+  username: JzufiJ62
+  password: 75bPoRcB
+- name: SOCKS5-2
   type: socks5
-  username: uqywawrz
-- name: D🔴🇺🇸hos[🤖]_dokng.com_8e0f16b9
-  password: Elysia20009=
-  port: 8001
-  server: disp.oxylabs.io
-  type: socks5
-  username: user-disp_7bfce1e5
-- name: D🔴🇰🇷hos_dokng.com_e6634bb5
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  password: gs4BXwT6SW
-  port: 10988
+  server: 45.61.188.134
+  port: 44499
+- name: HTTP-3
+  type: http
   server: 154.26.192.123
-  type: http
+  port: 10988
   username: fQ67Dpe5dU
-- name: C🟠🇲🇽hos_dokng.com_b092a0c0
-  password: DJy1T0dt
+  password: gs4BXwT6SW
+- name: SOCKS5-4
+  type: socks5
+  server: 94.194.166.52
   port: 42000
+  username: userLRgK
+  password: KsPAxZGn
+- name: SOCKS5-5
+  type: socks5
+  server: 72.57.228.87
+  port: 62000
+  username: UBXich0K
+  password: VvUAFi2E
+- name: SOCKS5-6
+  type: socks5
+  server: 72.57.228.30
+  port: 62000
+  username: UBXich0K
+  password: VvUAFi2E
+- name: SOCKS5-7
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+- name: SOCKS5-8
+  type: socks5
+  server: 104.168.249.36
+  port: 1080
+  username: test123
+  password: test123
+- name: SOCKS5-9
+  type: socks5
+  server: 23.230.200.136
+  port: 62000
+  username: uqywawrz
+  password: tta09q3b
+- name: SOCKS5-10
+  type: socks5
+  server: 69.16.157.244
+  port: 1080
+  username: ufCobhydz4Wd
+  password: JdFlrZhqHP
+- name: SOCKS5-11
+  type: socks5
   server: 144.225.47.82
-  type: socks5
+  port: 42000
   username: Tek2x6av
-- name: '[zhuhaiuk#016] JP - zhuhai.uk'
+  password: DJy1T0dt
+- name: SOCKS5-12
   type: socks5
-  server: 101.36.104.46
-  port: 10808
-- name: D🔴🇭🇰hos_dokng.com_f050c4a1
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
+  server: 144.56.22.78
+  port: 42000
+  username: L8wP3kQx
+  password: Zn5mR7vA
+- name: SOCKS5-13
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
+- name: SOCKS5-14
+  type: socks5
   server: 2.26.204.46
-  type: socks5
+  port: 31003
   username: socks
-- name: C🟠🇭🇰hos_dokng.com_5800c22b
-  password: '6666'
-  port: 6666
-  server: 8.210.157.145
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+- name: SOCKS5-15
   type: socks5
-  username: '6666'
-- name: D🔴🇯🇵hos_dokng.com_08b43c94
-  password: ZWCdC3C1
+  server: 103.18.230.167
   port: 42000
+  username: upnti4lz
+  password: 1ivrel5u
+- name: SOCKS5-16
+  type: socks5
+  server: 103.18.230.84
+  port: 42000
+  username: upnti4lz
+  password: 1ivrel5u
+- name: SOCKS5-17
+  type: socks5
+  server: 121.169.46.24
+  port: 62000
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: SOCKS5-18
+  type: socks5
   server: 103.248.150.166
-  type: socks5
+  port: 42000
   username: x0dM1dTw
-- name: D🔴🇻🇳hos_dokng.com_11eacb89
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.190
+  password: ZWCdC3C1
+- name: SOCKS5-19
   type: socks5
-  username: qT46DZLv
-- name: D🔴🇹🇭hos_dokng.com_da6cca38
-  password: 1pB7HV6u
-  port: 42000
-  server: 151.246.109.86
-  type: socks5
-  username: AJ3d9gJw
-- name: '[zhuhaiuk#017] JP - zhuhai.uk 02'
-  type: socks5
-  server: 101.36.104.239
-  port: 10808
-- name: D🔴🇮🇩hos_dokng.com_438f0e04
-  password: KzL82W3E
-  port: 62000
-  server: 198.87.102.86
-  type: socks5
-  username: Q7rN4d2S
-- name: D🔴🇹🇭hos_dokng.com_bf81894b
-  password: 1pB7HV6u
-  port: 42000
-  server: 151.246.109.158
-  type: socks5
-  username: AJ3d9gJw
-- name: D🔴🇮🇩hos_dokng.com_a8c10964
-  password: APJ7RmY9
-  port: 62000
   server: 202.155.99.222
-  type: socks5
+  port: 62000
   username: gebHTLF6
-- name: A🟢🇻🇳res_dokng.com_527aaa07
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.84
+  password: APJ7RmY9
+- name: SOCKS5-20
   type: socks5
-  username: qT46DZLv
-- name: D🔴🇹🇭hos_dokng.com_4ac1e526
-  password: YlRoWvE0dL_cUqS94wPeKnA4
+  server: 202.155.99.84
   port: 62000
-  server: 87.84.49.206
+  username: gebHTLF6
+  password: APJ7RmY9
+- name: SOCKS5-21
   type: socks5
+  server: 87.83.236.84
+  port: 62000
   username: ks878449260d
-- name: C🟠🇭🇰hos_dokng.com_77cc46e4
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: SOCKS5-22
   type: socks5
-  username: '6666'
-- name: A🟢🇹🇭res_dokng.com_b1a55893
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  server: 45.201.39.84
   port: 42000
-  server: 103.14.164.126
-  type: socks5
-  username: route164JIa2CBPxfy
-- name: C🟠🇹🇭hos_dokng.com_b691b0e7
-  password: wJEDdr08
-  port: 42000
-  server: 102.129.139.224
-  type: socks5
   username: 6ymFhLgB
-- name: '[zhuhaiuk#022] VN - zhuhai.uk'
+  password: wJEDdr08
+- name: SOCKS5-23
   type: socks5
-  server: 221.133.22.51
+  server: 82.47.152.84
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: D🔴🇹🇭hos_dokng.com_f6281f71
-  password: 7b2958
-  port: 42000
-  server: 103.13.213.185
+- name: SOCKS5-24
   type: socks5
+  server: 109.66.136.84
+  port: 42000
   username: usercd7b
-- name: D🔴🇹🇭hos_dokng.com_a8a9e262
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  password: 7b2958
+- name: SOCKS5-25
+  type: socks5
+  server: 82.47.152.30
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: SOCKS5-26
+  type: socks5
+  server: 198.87.102.86
+  port: 62000
+  username: Q7rN4d2S
+  password: KzL82W3E
+- name: SOCKS5-27
+  type: socks5
+  server: 109.66.135.84
   port: 42000
-  server: 103.14.164.30
+  username: usercd7b
+  password: 7b2958
+- name: SOCKS5-28
   type: socks5
+  server: 168.222.8.84
+  port: 42000
+  username: AJ3d9gJw
+  password: 1pB7HV6u
+- name: SOCKS5-29
+  type: socks5
+  server: 109.66.136.30
+  port: 42000
+  username: usercd7b
+  password: 7b2958
+- name: SOCKS5-30
+  type: socks5
+  server: 109.66.136.24
+  port: 42000
+  username: usercd7b
+  password: 7b2958
+- name: SOCKS5-31
+  type: socks5
+  server: 168.222.8.30
+  port: 42000
+  username: AJ3d9gJw
+  password: 1pB7HV6u
+- name: SOCKS5-32
+  type: socks5
+  server: 87.84.49.206
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: SOCKS5-33
+  type: socks5
+  server: 82.47.154.84
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: SOCKS5-34
+  type: socks5
+  server: 109.66.136.84
+  port: 42000
+  username: usercd7b
+  password: 7b2958
+- name: SOCKS5-35
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
   username: route164JIa2CBPxfy
-- name: 🇺🇸 065  | ⬇️ 7KB/s
-  password: test123
-  port: 1080
-  server: 104.168.249.36
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: SOCKS5-36
   type: socks5
-  username: test123
-- name: 🇳🇱 047  | ⬇️ 3KB/s
-  type: socks5
-  server: 185.145.99.41
-  port: 1080
-  username: test123
-  password: test123
-- name: HTTP-20.98.234.24:8080
+  server: 87.83.236.30
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: HTTP-37
   type: http
   server: 20.98.234.24
   port: 8080
-  udp: true
-- name: HTTP-165.227.21.81:10000
-  type: http
-  server: 165.227.21.81
-  port: 10000
-  udp: true
-- name: HTTP-43.167.10.150:8080
-  type: http
-  server: 43.167.10.150
-  port: 8080
-  udp: true
-- name: HTTP-43.99.60.244:8089
-  type: http
-  server: 43.99.60.244
-  port: 8089
-  udp: true
-- name: HTTP-45.194.41.155:8080
-  type: http
-  server: 45.194.41.155
-  port: 8080
-  udp: true
-- name: HTTP-185.215.247.132:8443
-  type: http
-  server: 185.215.247.132
-  port: 8443
-  udp: true
-- name: HTTP-103.122.137.137:8080
-  type: http
-  server: 103.122.137.137
-  port: 8080
-  udp: true
-- name: HTTP-109.198.195.178:3128
-  type: http
-  server: 109.198.195.178
-  port: 3128
-  udp: true
-- name: HTTP-85.104.3.232:3310
-  type: http
-  server: 85.104.3.232
-  port: 3310
-  udp: true
-- name: HTTP-158.180.35.21:8888
-  type: http
-  server: 158.180.35.21
-  port: 8888
-  udp: true
-- name: HTTP-154.12.60.109:3128
-  type: http
-  server: 154.12.60.109
-  port: 3128
-  udp: true
-- name: HTTP-203.86.122.227:3128
-  type: http
-  server: 203.86.122.227
-  port: 3128
-  udp: true
-- name: HTTP-181.119.238.58:999
-  type: http
-  server: 181.119.238.58
-  port: 999
-  udp: true
-- name: HTTP-103.187.147.106:3128
-  type: http
-  server: 103.187.147.106
-  port: 3128
-  udp: true
-- name: HTTP-157.20.142.34:9595
-  type: http
-  server: 157.20.142.34
-  port: 9595
-  udp: true
-- name: HTTP-18.191.136.195:3128
-  type: http
-  server: 18.191.136.195
-  port: 3128
-  udp: true
-- name: HTTP-45.133.107.192:81
-  type: http
-  server: 45.133.107.192
-  port: 81
-  udp: true
-- name: HTTP-210.176.114.190:8080
-  type: http
-  server: 210.176.114.190
-  port: 8080
-  udp: true
-- name: HTTP-111.88.135.15:3128
-  type: http
-  server: 111.88.135.15
-  port: 3128
-  udp: true
-- name: HTTP-101.53.9.226:3128
-  type: http
-  server: 101.53.9.226
-  port: 3128
-  udp: true
-- name: HTTP-180.183.148.114:8080
-  type: http
-  server: 180.183.148.114
-  port: 8080
-  udp: true
-- name: HTTP-163.223.116.211:8090
-  type: http
-  server: 163.223.116.211
-  port: 8090
-  udp: true
-- name: HTTP-92.51.45.150:10808
-  type: http
-  server: 92.51.45.150
+- name: SOCKS5-38
+  type: socks5
+  server: 104.234.70.84
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+- name: SOCKS5-39
+  type: socks5
+  server: 87.81.70.2
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: SOCKS5-40
+  type: socks5
+  server: 101.36.104.46
   port: 10808
-  udp: true
-- name: HTTP-177.93.48.139:999
-  type: http
-  server: 177.93.48.139
-  port: 999
-  udp: true
-- name: HTTP-111.119.162.248:10909
-  type: http
-  server: 111.119.162.248
-  port: 10909
-  udp: true
-- name: HTTP-104.238.176.200:10808
-  type: http
-  server: 104.238.176.200
+- name: SOCKS5-41
+  type: socks5
+  server: 103.14.164.30
+  port: 42000
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: SOCKS5-42
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+- name: SOCKS5-43
+  type: socks5
+  server: 104.234.70.30
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+- name: SOCKS5-44
+  type: socks5
+  server: 87.81.70.2
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: SOCKS5-45
+  type: socks5
+  server: 82.47.154.30
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: SOCKS5-46
+  type: socks5
+  server: 103.14.164.84
+  port: 42000
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: SOCKS5-47
+  type: socks5
+  server: 101.36.104.239
   port: 10808
-  udp: true
-- name: HTTP-45.232.0.2:8080
-  type: http
-  server: 45.232.0.2
-  port: 8080
-  udp: true
-- name: HTTP-102.209.58.149:8080
-  type: http
-  server: 102.209.58.149
-  port: 8080
-  udp: true
-- name: HTTP-43.252.106.99:8080
-  type: http
-  server: 43.252.106.99
-  port: 8080
-  udp: true
+- name: SOCKS5-48
+  type: socks5
+  server: 103.248.150.84
+  port: 42000
+  username: x0dM1dTw
+  password: ZWCdC3C1
+- name: SOCKS5-49
+  type: socks5
+  server: 103.13.213.185
+  port: 42000
+  username: usercd7b
+  password: 7b2958
+- name: SOCKS5-50
+  type: socks5
+  server: 103.248.150.30
+  port: 42000
+  username: x0dM1dTw
+  password: ZWCdC3C1
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - U⚪🇳🇱ukn[🎡️]_dokng.com_09a4d516
-  - A+🟢🇺🇸mob_dokng.com_67802e55
-  - D🔴🇺🇸hos[🤖]_dokng.com_8e0f16b9
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - C🟠🇲🇽hos_dokng.com_b092a0c0
-  - '[zhuhaiuk#016] JP - zhuhai.uk'
-  - D🔴🇭🇰hos_dokng.com_f050c4a1
-  - C🟠🇭🇰hos_dokng.com_5800c22b
-  - D🔴🇯🇵hos_dokng.com_08b43c94
-  - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇹🇭hos_dokng.com_da6cca38
-  - '[zhuhaiuk#017] JP - zhuhai.uk 02'
-  - D🔴🇮🇩hos_dokng.com_438f0e04
-  - D🔴🇹🇭hos_dokng.com_bf81894b
-  - D🔴🇮🇩hos_dokng.com_a8c10964
-  - A🟢🇻🇳res_dokng.com_527aaa07
-  - D🔴🇹🇭hos_dokng.com_4ac1e526
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - A🟢🇹🇭res_dokng.com_b1a55893
-  - C🟠🇹🇭hos_dokng.com_b691b0e7
-  - '[zhuhaiuk#022] VN - zhuhai.uk'
-  - D🔴🇹🇭hos_dokng.com_f6281f71
-  - D🔴🇹🇭hos_dokng.com_a8a9e262
-  - 🇺🇸 065  | ⬇️ 7KB/s
-  - 🇳🇱 047  | ⬇️ 3KB/s
-  - HTTP-20.98.234.24:8080
-  - HTTP-165.227.21.81:10000
-  - HTTP-43.167.10.150:8080
-  - HTTP-43.99.60.244:8089
-  - HTTP-45.194.41.155:8080
-  - HTTP-185.215.247.132:8443
-  - HTTP-103.122.137.137:8080
-  - HTTP-109.198.195.178:3128
-  - HTTP-85.104.3.232:3310
-  - HTTP-158.180.35.21:8888
-  - HTTP-154.12.60.109:3128
-  - HTTP-203.86.122.227:3128
-  - HTTP-181.119.238.58:999
-  - HTTP-103.187.147.106:3128
-  - HTTP-157.20.142.34:9595
-  - HTTP-18.191.136.195:3128
-  - HTTP-45.133.107.192:81
-  - HTTP-210.176.114.190:8080
-  - HTTP-111.88.135.15:3128
-  - HTTP-101.53.9.226:3128
-  - HTTP-180.183.148.114:8080
-  - HTTP-163.223.116.211:8090
-  - HTTP-92.51.45.150:10808
-  - HTTP-177.93.48.139:999
-  - HTTP-111.119.162.248:10909
-  - HTTP-104.238.176.200:10808
-  - HTTP-45.232.0.2:8080
-  - HTTP-102.209.58.149:8080
-  - HTTP-43.252.106.99:8080
+  - SOCKS5-1
+  - SOCKS5-2
+  - HTTP-3
+  - SOCKS5-4
+  - SOCKS5-5
+  - SOCKS5-6
+  - SOCKS5-7
+  - SOCKS5-8
+  - SOCKS5-9
+  - SOCKS5-10
+  - SOCKS5-11
+  - SOCKS5-12
+  - SOCKS5-13
+  - SOCKS5-14
+  - SOCKS5-15
+  - SOCKS5-16
+  - SOCKS5-17
+  - SOCKS5-18
+  - SOCKS5-19
+  - SOCKS5-20
+  - SOCKS5-21
+  - SOCKS5-22
+  - SOCKS5-23
+  - SOCKS5-24
+  - SOCKS5-25
+  - SOCKS5-26
+  - SOCKS5-27
+  - SOCKS5-28
+  - SOCKS5-29
+  - SOCKS5-30
+  - SOCKS5-31
+  - SOCKS5-32
+  - SOCKS5-33
+  - SOCKS5-34
+  - SOCKS5-35
+  - SOCKS5-36
+  - HTTP-37
+  - SOCKS5-38
+  - SOCKS5-39
+  - SOCKS5-40
+  - SOCKS5-41
+  - SOCKS5-42
+  - SOCKS5-43
+  - SOCKS5-44
+  - SOCKS5-45
+  - SOCKS5-46
+  - SOCKS5-47
+  - SOCKS5-48
+  - SOCKS5-49
+  - SOCKS5-50
 - name: 自动选择
   type: url-test
-  url: http://www.google.com/generate_204
+  url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - U⚪🇳🇱ukn[🎡️]_dokng.com_09a4d516
-  - A+🟢🇺🇸mob_dokng.com_67802e55
-  - D🔴🇺🇸hos[🤖]_dokng.com_8e0f16b9
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - C🟠🇲🇽hos_dokng.com_b092a0c0
-  - '[zhuhaiuk#016] JP - zhuhai.uk'
-  - D🔴🇭🇰hos_dokng.com_f050c4a1
-  - C🟠🇭🇰hos_dokng.com_5800c22b
-  - D🔴🇯🇵hos_dokng.com_08b43c94
-  - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇹🇭hos_dokng.com_da6cca38
-  - '[zhuhaiuk#017] JP - zhuhai.uk 02'
-  - D🔴🇮🇩hos_dokng.com_438f0e04
-  - D🔴🇹🇭hos_dokng.com_bf81894b
-  - D🔴🇮🇩hos_dokng.com_a8c10964
-  - A🟢🇻🇳res_dokng.com_527aaa07
-  - D🔴🇹🇭hos_dokng.com_4ac1e526
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - A🟢🇹🇭res_dokng.com_b1a55893
-  - C🟠🇹🇭hos_dokng.com_b691b0e7
-  - '[zhuhaiuk#022] VN - zhuhai.uk'
-  - D🔴🇹🇭hos_dokng.com_f6281f71
-  - D🔴🇹🇭hos_dokng.com_a8a9e262
-  - 🇺🇸 065  | ⬇️ 7KB/s
-  - 🇳🇱 047  | ⬇️ 3KB/s
-  - HTTP-20.98.234.24:8080
-  - HTTP-165.227.21.81:10000
-  - HTTP-43.167.10.150:8080
-  - HTTP-43.99.60.244:8089
-  - HTTP-45.194.41.155:8080
-  - HTTP-185.215.247.132:8443
-  - HTTP-103.122.137.137:8080
-  - HTTP-109.198.195.178:3128
-  - HTTP-85.104.3.232:3310
-  - HTTP-158.180.35.21:8888
-  - HTTP-154.12.60.109:3128
-  - HTTP-203.86.122.227:3128
-  - HTTP-181.119.238.58:999
-  - HTTP-103.187.147.106:3128
-  - HTTP-157.20.142.34:9595
-  - HTTP-18.191.136.195:3128
-  - HTTP-45.133.107.192:81
-  - HTTP-210.176.114.190:8080
-  - HTTP-111.88.135.15:3128
-  - HTTP-101.53.9.226:3128
-  - HTTP-180.183.148.114:8080
-  - HTTP-163.223.116.211:8090
-  - HTTP-92.51.45.150:10808
-  - HTTP-177.93.48.139:999
-  - HTTP-111.119.162.248:10909
-  - HTTP-104.238.176.200:10808
-  - HTTP-45.232.0.2:8080
-  - HTTP-102.209.58.149:8080
-  - HTTP-43.252.106.99:8080
+  - SOCKS5-1
+  - SOCKS5-2
+  - HTTP-3
+  - SOCKS5-4
+  - SOCKS5-5
+  - SOCKS5-6
+  - SOCKS5-7
+  - SOCKS5-8
+  - SOCKS5-9
+  - SOCKS5-10
+  - SOCKS5-11
+  - SOCKS5-12
+  - SOCKS5-13
+  - SOCKS5-14
+  - SOCKS5-15
+  - SOCKS5-16
+  - SOCKS5-17
+  - SOCKS5-18
+  - SOCKS5-19
+  - SOCKS5-20
+  - SOCKS5-21
+  - SOCKS5-22
+  - SOCKS5-23
+  - SOCKS5-24
+  - SOCKS5-25
+  - SOCKS5-26
+  - SOCKS5-27
+  - SOCKS5-28
+  - SOCKS5-29
+  - SOCKS5-30
+  - SOCKS5-31
+  - SOCKS5-32
+  - SOCKS5-33
+  - SOCKS5-34
+  - SOCKS5-35
+  - SOCKS5-36
+  - HTTP-37
+  - SOCKS5-38
+  - SOCKS5-39
+  - SOCKS5-40
+  - SOCKS5-41
+  - SOCKS5-42
+  - SOCKS5-43
+  - SOCKS5-44
+  - SOCKS5-45
+  - SOCKS5-46
+  - SOCKS5-47
+  - SOCKS5-48
+  - SOCKS5-49
+  - SOCKS5-50
 rules:
 - DOMAIN-SUFFIX,google.com,节点选择
+- DOMAIN-SUFFIX,googleapis.com,节点选择
 - DOMAIN-SUFFIX,youtube.com,节点选择
+- DOMAIN-SUFFIX,facebook.com,节点选择
+- DOMAIN-SUFFIX,twitter.com,节点选择
 - DOMAIN-SUFFIX,github.com,节点选择
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
