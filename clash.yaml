@@ -1,1 +1,36 @@
-PLACEHOLDER_CONTENT
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: SOCKS5-test1
+  type: socks5
+  server: 216.132.114.27
+  port: 62000
+  username: JzufiJ62
+  password: 75bPoRcB
+- name: HTTP-test2
+  type: http
+  server: 154.26.192.123
+  port: 10988
+  username: fQ67Dpe5dU
+  password: gs4BXwT6SW
+proxy-groups:
+- name: 节点选择
+  type: select
+  proxies:
+  - 自动选择
+  - SOCKS5-test1
+  - HTTP-test2
+- name: 自动选择
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - SOCKS5-test1
+  - HTTP-test2
+rules:
+- DOMAIN-SUFFIX,google.com,节点选择
+- GEOIP,CN,DIRECT
+- MATCH,节点选择
