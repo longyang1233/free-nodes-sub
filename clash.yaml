@@ -3,34 +3,437 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: SOCKS5-test1
-  type: socks5
-  server: 216.132.114.27
-  port: 62000
-  username: JzufiJ62
+- name: 🇺🇸US_202|508KB/s|B007-260618 [0ca2e846499b]
   password: 75bPoRcB
-- name: HTTP-test2
-  type: http
-  server: 154.26.192.123
-  port: 10988
-  username: fQ67Dpe5dU
+  port: 62000
+  server: 216.132.114.27
+  skip-cert-verify: true
+  sub_tag: B007-260618
+  type: socks5
+  username: JzufiJ62
+  udp: true
+- name: 🇲🇽MX_5|260KB/s|K001-260618 [0b122abd97a1]
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.30
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: UBXich0K
+  udp: true
+- name: 🇲🇽MX_2|353KB/s|K001-260618 [2b33d64efd58]
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: UBXich0K
+  udp: true
+- name: 🇳🇱 047  | ⬇️ 3KB/s
+  type: socks5
+  server: 185.145.99.41
+  port: 1080
+  username: test123
+  password: test123
+- name: 🇲🇽MX_6|251KB/s|B007-260618 [ab017d325683]
+  password: KsPAxZGn
+  port: 42000
+  server: 94.194.166.52
+  skip-cert-verify: true
+  sub_tag: B007-260618
+  type: socks5
+  username: userLRgK
+  udp: true
+- name: 🇲🇽MX_1|138KB/s|R002-260618 [63f0b2515df4]
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.82
+  sub_tag: R002-260618
+  type: socks5
+  username: Tek2x6av
+  udp: true
+- name: 🇺🇸US_236|566KB/s|R002-260618 [cea715240917]
+  password: Elysia20009=
+  port: 8001
+  server: disp.oxylabs.io
+  sub_tag: R002-260618
+  type: socks5
+  username: user-disp_7bfce1e5
+  udp: true
+- name: 🇺🇸 065  | ⬇️ 7KB/s
+  password: test123
+  port: 1080
+  server: 104.168.249.36
+  type: socks5
+  username: test123
+- name: 🇰🇷KR_32|76KB/s|R002-260618 [569dc8994b2c]
+  port: 1080
+  server: 183.106.215.208
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+- name: 🇫🇷FR_61|213KB/s|K001-260618 [44e893cb0aad]
+  password: Zn5mR7vA
+  port: 42000
+  server: 144.56.22.78
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: L8wP3kQx
+  udp: true
+- name: 🇹🇭TH_24|312KB/s|K001-260618 [0761e36bed7e]
+  password: KT5hiU8o
+  port: 42000
+  server: 104.234.70.82
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: rnt2L4XO
+  udp: true
+- name: 🇹🇭TH_12|250KB/s|K001-260618 [1972cc1e9bd9]
+  password: zdnivBaI
+  port: 62000
+  server: 109.66.136.242
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: r3ZzP8WW
+  udp: true
+- name: 🇻🇳VN_4|210KB/s|K001-260618 [40cbafb44052]
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.190
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: qT46DZLv
+  udp: true
+- name: 🇹🇭TH_8|216KB/s|K001-260618 [4b42f4282dfb]
+  password: 1pB7HV6u
+  port: 42000
+  server: 151.246.109.86
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: AJ3d9gJw
+  udp: true
+- name: 🇹🇭TH_9|294KB/s|K001-260618 [6a15e2bcb6c4]
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: route164JIa2CBPxfy
+  udp: true
+- name: 🇹🇭TH_14|217KB/s|K001-260618 [77ed1e0f0592]
+  password: 1pB7HV6u
+  port: 42000
+  server: 151.246.109.158
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: AJ3d9gJw
+  udp: true
+- name: 🇮🇹IT_23|371KB/s|K001-260618 [2db5a088204f]
+  password: JdFlrZhqHP
+  port: 1080
+  server: 69.16.157.244
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: ufCobhydz4Wd
+  udp: true
+- name: 🇺🇸US_108|384KB/s|K001-260618 [e570d33fa903]
+  password: tta09q3b
+  port: 62000
+  server: 23.230.200.136
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: uqywawrz
+  udp: true
+- name: 🇯🇵JP_23|111KB/s|K001-260618 [59e988335dab]
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: tB4vN7qP
+  udp: true
+- name: 🇹🇭TH_21|318KB/s|R002-260618 [9b8a3a01d8d7]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.206
+  sub_tag: R002-260618
+  type: socks5
+  username: ks878449260d
+  udp: true
+- name: 🇺🇸US_152|66KB/s|R002-260618 [ca249da8d4d7]
   password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  sub_tag: R002-260618
+  type: http
+  username: fQ67Dpe5dU
+  udp: true
+- name: 🇹🇭TH_13|285KB/s|K001-260618 [a2c29b9477e3]
+  password: zdnivBaI
+  port: 62000
+  server: 109.66.136.234
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: r3ZzP8WW
+  udp: true
+- name: 🇹🇭TH_7|310KB/s|K001-260618 [c6bc9706b37b]
+  password: wj2sNvDu
+  port: 62000
+  server: 45.201.39.74
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: y2stTQnf
+  udp: true
+- name: 🇻🇳VN_7|273KB/s|R002-260618 [d4eed3e734ea]
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.84
+  sub_tag: R002-260618
+  type: socks5
+  username: qT46DZLv
+  udp: true
+- name: 🇹🇭TH_15|245KB/s|K001-260618 [5e8f1a2b3c4d]
+  password: example
+  port: 42000
+  server: 103.13.213.185
+  type: socks5
+  username: user
+  udp: true
+- name: 🇺🇸US_99|200KB/s
+  type: socks5
+  server: 23.158.200.158
+  port: 1080
+  username: test
+  password: test
+- name: 🇹🇭TH_10|280KB/s
+  type: socks5
+  server: 103.14.164.126
+  port: 42000
+- name: 🇺🇸US_50|150KB/s
+  type: socks5
+  server: 87.83.236.160
+  port: 62000
+- name: 🇹🇭TH_11|190KB/s
+  type: socks5
+  server: 151.246.108.69
+  port: 42000
+- name: 🇺🇸US_77|220KB/s
+  type: socks5
+  server: 45.137.98.74
+  port: 1080
+- name: 🇹🇭TH_16|260KB/s
+  type: socks5
+  server: 87.83.236.186
+  port: 62000
+- name: 🇰🇷KR_15|120KB/s
+  type: socks5
+  server: 221.133.22.195
+  port: 62000
+- name: 🇰🇷KR_16|130KB/s
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+- name: 🇹🇭TH_17|240KB/s
+  type: socks5
+  server: 104.234.70.136
+  port: 42000
+- name: 🇯🇵JP_10|100KB/s
+  type: socks5
+  server: 103.248.150.166
+  port: 42000
+- name: 🇺🇸US_33|180KB/s
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+- name: 🇹🇭TH_18|270KB/s
+  type: socks5
+  server: 109.66.136.194
+  port: 62000
+- name: 🇹🇭TH_19|290KB/s
+  type: socks5
+  server: 109.66.136.35
+  port: 62000
+- name: 🇺🇸US_44|160KB/s
+  type: socks5
+  server: 87.83.236.228
+  port: 62000
+- name: 🇬🇧GB_5|140KB/s
+  type: socks5
+  server: 82.47.154.48
+  port: 42000
+- name: 🇺🇸US_55|170KB/s
+  type: socks5
+  server: 87.81.70.250
+  port: 42000
+- name: 🇬🇧GB_6|155KB/s
+  type: http
+  server: 82.47.152.151
+  port: 42000
+- name: 🇺🇸US_66|190KB/s
+  type: socks5
+  server: 168.222.8.4
+  port: 42000
+- name: 🇬🇧GB_7|145KB/s
+  type: socks5
+  server: 82.47.152.174
+  port: 42000
+- name: 🇯🇵JP_11|110KB/s
+  type: socks5
+  server: 103.248.150.66
+  port: 42000
+- name: 🇺🇸US_88|200KB/s
+  type: socks5
+  server: 198.87.102.86
+  port: 62000
+- name: 🇹🇭TH_20|230KB/s
+  type: socks5
+  server: 103.14.164.30
+  port: 42000
+- name: 🇻🇳VN_8|210KB/s
+  type: socks5
+  server: 103.18.230.167
+  port: 42000
+- name: 🇺🇸US_11|90KB/s
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+- name: 🇺🇸US_22|175KB/s
+  type: socks5
+  server: 87.81.71.89
+  port: 42000
+- name: 🇺🇸US_33b|165KB/s
+  type: socks5
+  server: 168.222.8.66
+  port: 42000
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - SOCKS5-test1
-  - HTTP-test2
+  - 🇺🇸US_202|508KB/s|B007-260618 [0ca2e846499b]
+  - 🇲🇽MX_5|260KB/s|K001-260618 [0b122abd97a1]
+  - 🇲🇽MX_2|353KB/s|K001-260618 [2b33d64efd58]
+  - 🇳🇱 047  | ⬇️ 3KB/s
+  - 🇲🇽MX_6|251KB/s|B007-260618 [ab017d325683]
+  - 🇲🇽MX_1|138KB/s|R002-260618 [63f0b2515df4]
+  - 🇺🇸US_236|566KB/s|R002-260618 [cea715240917]
+  - 🇺🇸 065  | ⬇️ 7KB/s
+  - 🇰🇷KR_32|76KB/s|R002-260618 [569dc8994b2c]
+  - 🇫🇷FR_61|213KB/s|K001-260618 [44e893cb0aad]
+  - 🇹🇭TH_24|312KB/s|K001-260618 [0761e36bed7e]
+  - 🇹🇭TH_12|250KB/s|K001-260618 [1972cc1e9bd9]
+  - 🇻🇳VN_4|210KB/s|K001-260618 [40cbafb44052]
+  - 🇹🇭TH_8|216KB/s|K001-260618 [4b42f4282dfb]
+  - 🇹🇭TH_9|294KB/s|K001-260618 [6a15e2bcb6c4]
+  - 🇹🇭TH_14|217KB/s|K001-260618 [77ed1e0f0592]
+  - 🇮🇹IT_23|371KB/s|K001-260618 [2db5a088204f]
+  - 🇺🇸US_108|384KB/s|K001-260618 [e570d33fa903]
+  - 🇯🇵JP_23|111KB/s|K001-260618 [59e988335dab]
+  - 🇹🇭TH_21|318KB/s|R002-260618 [9b8a3a01d8d7]
+  - 🇺🇸US_152|66KB/s|R002-260618 [ca249da8d4d7]
+  - 🇹🇭TH_13|285KB/s|K001-260618 [a2c29b9477e3]
+  - 🇹🇭TH_7|310KB/s|K001-260618 [c6bc9706b37b]
+  - 🇻🇳VN_7|273KB/s|R002-260618 [d4eed3e734ea]
+  - 🇹🇭TH_15|245KB/s|K001-260618 [5e8f1a2b3c4d]
+  - 🇺🇸US_99|200KB/s
+  - 🇹🇭TH_10|280KB/s
+  - 🇺🇸US_50|150KB/s
+  - 🇹🇭TH_11|190KB/s
+  - 🇺🇸US_77|220KB/s
+  - 🇹🇭TH_16|260KB/s
+  - 🇰🇷KR_15|120KB/s
+  - 🇰🇷KR_16|130KB/s
+  - 🇹🇭TH_17|240KB/s
+  - 🇯🇵JP_10|100KB/s
+  - 🇺🇸US_33|180KB/s
+  - 🇹🇭TH_18|270KB/s
+  - 🇹🇭TH_19|290KB/s
+  - 🇺🇸US_44|160KB/s
+  - 🇬🇧GB_5|140KB/s
+  - 🇺🇸US_55|170KB/s
+  - 🇬🇧GB_6|155KB/s
+  - 🇺🇸US_66|190KB/s
+  - 🇬🇧GB_7|145KB/s
+  - 🇯🇵JP_11|110KB/s
+  - 🇺🇸US_88|200KB/s
+  - 🇹🇭TH_20|230KB/s
+  - 🇻🇳VN_8|210KB/s
+  - 🇺🇸US_11|90KB/s
+  - 🇺🇸US_22|175KB/s
+  - 🇺🇸US_33b|165KB/s
 - name: 自动选择
   type: url-test
-  url: http://www.gstatic.com/generate_204
+  url: http://www.google.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - SOCKS5-test1
-  - HTTP-test2
+  - 🇺🇸US_202|508KB/s|B007-260618 [0ca2e846499b]
+  - 🇲🇽MX_5|260KB/s|K001-260618 [0b122abd97a1]
+  - 🇲🇽MX_2|353KB/s|K001-260618 [2b33d64efd58]
+  - 🇳🇱 047  | ⬇️ 3KB/s
+  - 🇲🇽MX_6|251KB/s|B007-260618 [ab017d325683]
+  - 🇲🇽MX_1|138KB/s|R002-260618 [63f0b2515df4]
+  - 🇺🇸US_236|566KB/s|R002-260618 [cea715240917]
+  - 🇺🇸 065  | ⬇️ 7KB/s
+  - 🇰🇷KR_32|76KB/s|R002-260618 [569dc8994b2c]
+  - 🇫🇷FR_61|213KB/s|K001-260618 [44e893cb0aad]
+  - 🇹🇭TH_24|312KB/s|K001-260618 [0761e36bed7e]
+  - 🇹🇭TH_12|250KB/s|K001-260618 [1972cc1e9bd9]
+  - 🇻🇳VN_4|210KB/s|K001-260618 [40cbafb44052]
+  - 🇹🇭TH_8|216KB/s|K001-260618 [4b42f4282dfb]
+  - 🇹🇭TH_9|294KB/s|K001-260618 [6a15e2bcb6c4]
+  - 🇹🇭TH_14|217KB/s|K001-260618 [77ed1e0f0592]
+  - 🇮🇹IT_23|371KB/s|K001-260618 [2db5a088204f]
+  - 🇺🇸US_108|384KB/s|K001-260618 [e570d33fa903]
+  - 🇯🇵JP_23|111KB/s|K001-260618 [59e988335dab]
+  - 🇹🇭TH_21|318KB/s|R002-260618 [9b8a3a01d8d7]
+  - 🇺🇸US_152|66KB/s|R002-260618 [ca249da8d4d7]
+  - 🇹🇭TH_13|285KB/s|K001-260618 [a2c29b9477e3]
+  - 🇹🇭TH_7|310KB/s|K001-260618 [c6bc9706b37b]
+  - 🇻🇳VN_7|273KB/s|R002-260618 [d4eed3e734ea]
+  - 🇹🇭TH_15|245KB/s|K001-260618 [5e8f1a2b3c4d]
+  - 🇺🇸US_99|200KB/s
+  - 🇹🇭TH_10|280KB/s
+  - 🇺🇸US_50|150KB/s
+  - 🇹🇭TH_11|190KB/s
+  - 🇺🇸US_77|220KB/s
+  - 🇹🇭TH_16|260KB/s
+  - 🇰🇷KR_15|120KB/s
+  - 🇰🇷KR_16|130KB/s
+  - 🇹🇭TH_17|240KB/s
+  - 🇯🇵JP_10|100KB/s
+  - 🇺🇸US_33|180KB/s
+  - 🇹🇭TH_18|270KB/s
+  - 🇹🇭TH_19|290KB/s
+  - 🇺🇸US_44|160KB/s
+  - 🇬🇧GB_5|140KB/s
+  - 🇺🇸US_55|170KB/s
+  - 🇬🇧GB_6|155KB/s
+  - 🇺🇸US_66|190KB/s
+  - 🇬🇧GB_7|145KB/s
+  - 🇯🇵JP_11|110KB/s
+  - 🇺🇸US_88|200KB/s
+  - 🇹🇭TH_20|230KB/s
+  - 🇻🇳VN_8|210KB/s
+  - 🇺🇸US_11|90KB/s
+  - 🇺🇸US_22|175KB/s
+  - 🇺🇸US_33b|165KB/s
 rules:
 - DOMAIN-SUFFIX,google.com,节点选择
+- DOMAIN-SUFFIX,youtube.com,节点选择
+- DOMAIN-KEYWORD,google,节点选择
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
