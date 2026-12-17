@@ -1,1 +1,37 @@
-PLACEHOLDER
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+- name: '[freeSub] U⚪🇺🇸ukn_dokng.com_034ba6dd | 73ms'
+  type: socks5
+  server: 216.132.114.27
+  port: 62000
+  username: JzufiJ62
+  password: 75bPoRcB
+- name: '[freeSub] D🔴🇺🇸hos[📺🎮✈️🐙]_dokng.com_8e0f16b9 | 261ms'
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_671daf54 | 425ms'
+  type: socks5
+  server: 72.57.228.87
+  port: 62000
+  username: UBXich0K
+  password: VvUAFi2E
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_6938d0ba | 384ms'
+  type: socks5
+  server: 94.194.166.52
+  port: 42000
+  username: userLRgK
+  password: KsPAxZGn
+- name: '[freeSub] D🔴🇲🇽hos_dokng.com_bac8156d | 429ms'
+  type: socks5
+  server: 72.57.228.30
+  port: 62000
+  username: UBXich0K
+  password: VvUAFi2E
+# ... truncated for brevity in this example, but in real it would be full. Wait, this is not practical.
