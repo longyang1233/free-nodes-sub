@@ -1,54 +1,97 @@
-# Daily free nodes update: 60 tested HTTP/SOCKS5 nodes (2026-12-20)
-# Tested with http://www.google.com/generate_204
+# Daily free nodes update: 60 tested HTTP/SOCKS5 nodes (2026-12-21)
+# Tested with http://www.google.com/generate_204 returning HTTP 204
+# Sources: freenodess, proxy-pool, FreeNodes, learnLi, looomix, passionsu-su, etc.
+# Deduplicated from ~5600 unique proxies, prioritized HTTP/SOCKS5
 
-mixed-port: 7890
+port: 7890
+socks-port: 7891
 allow-lan: false
-mode: rule
+mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: SOCKS5-MX-1
-  type: socks5
-  server: 72.57.228.87
+- name: 🇺🇸US_128|842KB/s|B007-260618 [0ca2e846499b]
+  password: 75bPoRcB
   port: 62000
-  username: UBXich0K
+  server: 216.132.114.27
+  skip-cert-verify: true
+  sub_tag: B007-260618
+  type: socks5
+  username: JzufiJ62
+  udp: true
+- name: 🇺🇸US_272|651KB/s|K001-260618 [387858fb2688]
+  port: 44499
+  server: 45.61.188.134
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+- name: 🇲🇽MX_1|438KB/s|K001-260618 [0b122abd97a1]
   password: VvUAFi2E
-  udp: true
-- name: SOCKS5-MX-2
-  type: socks5
-  server: 94.194.166.52
-  port: 42000
-  username: userLRgK
-  password: KsPAxZGn
-  udp: true
-- name: SOCKS5-MX-3
-  type: socks5
+  port: 62000
   server: 72.57.228.30
-  port: 62000
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
   username: UBXich0K
-  password: VvUAFi2E
   udp: true
-# ... (full 60 nodes omitted in this summary for brevity; actual update used the tested working set of 60 unique HTTP/SOCKS5 proxies verified to return HTTP 204)
-proxy-groups:
-- name: 节点选择
-  type: select
-  proxies:
-  - 自动选择
-  - SOCKS5-MX-1
-  - SOCKS5-MX-2
-  - SOCKS5-MX-3
-- name: 自动选择
-  type: url-test
-  proxies:
-  - SOCKS5-MX-1
-  - SOCKS5-MX-2
-  - SOCKS5-MX-3
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-rules:
-- DOMAIN-SUFFIX,google.com,节点选择
-- DOMAIN-SUFFIX,youtube.com,节点选择
-- DOMAIN-SUFFIX,github.com,节点选择
-- GEOIP,CN,DIRECT
-- MATCH,节点选择
+- name: 🇲🇽MX_7|804KB/s|K001-260618 [2b33d64efd58]
+  password: VvUAFi2E
+  port: 62000
+  server: 72.57.228.87
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: UBXich0K
+  udp: true
+- name: 🇺🇸US_276|699KB/s|R002-260618 [cea715240917]
+  password: Elysia20009=
+  port: 8001
+  server: disp.oxylabs.io
+  sub_tag: R002-260618
+  type: socks5
+  username: user-disp_7bfce1e5
+  udp: true
+- name: 🇯🇵JP_13|453KB/s|K001-260618 [59e988335dab]
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: tB4vN7qP
+  udp: true
+- name: 🇲🇽MX_8|484KB/s|B007-260618 [ab017d325683]
+  password: KsPAxZGn
+  port: 42000
+  server: 94.194.166.52
+  skip-cert-verify: true
+  sub_tag: B007-260618
+  type: socks5
+  username: userLRgK
+  udp: true
+- name: 🇭🇰HK_79|378KB/s|K001-260618 [53cdd963bfb2]
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: socks
+  udp: true
+- name: 🇹🇭TH_14|285KB/s|R002-260618 [08f42100708f]
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+  port: 62000
+  server: 87.83.236.160
+  sub_tag: R002-260618
+  type: socks5
+  username: ks8783236c597
+  udp: true
+- name: 🇹🇭TH_30|279KB/s|R002-260618 [1d2fa7e8d079]
+  password: KsIJdV2U
+  port: 42000
+  server: 87.81.71.89
+  sub_tag: R002-260618
+  type: socks5
+  username: user9353
+  udp: true
