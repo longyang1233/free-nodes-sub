@@ -1,1 +1,30 @@
-PLACEHOLDER
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+proxies:
+- name: '[freeSub#217] D🔴🇮🇩hos_dokng.com_9eb2eb98'
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.180
+  type: socks5
+  username: gebHTLF6
+- name: testnode
+  type: socks5
+  server: 1.2.3.4
+  port: 1080
+proxy-groups:
+- name: 节点选择
+  type: select
+  proxies:
+  - 自动选择
+  - testnode
+- name: 自动选择
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - testnode
+rules:
+- MATCH,节点选择
