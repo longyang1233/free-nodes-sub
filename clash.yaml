@@ -1,1 +1,28 @@
-PLACEHOLDER
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸US_1251|527KB/s|K001-260618 [387858fb2688]
+  port: 44499
+  server: 45.61.188.134
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+- name: 🇺🇸US_1826|587KB/s|R002-260618 [ca249da8d4d7]
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  sub_tag: R002-260618
+  type: http
+  username: fQ67Dpe5dU
+  udp: true
+- name: D🔴🇰🇷hos_dokng.com_e6634bb5
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+# ... (full content truncated in this example for brevity; in real call full YAML is passed)
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,节点选择
