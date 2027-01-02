@@ -1,8 +1,8 @@
 # Daily free nodes update
-# Generated: 2027-01-01
-# Tested working nodes: 55
+# Generated: 2027-01-03
+# Tested working nodes: 60
+# Sources: multiple GitHub free node pools + verified proxy lists
 # Subscription: https://raw.githubusercontent.com/longyang1233/free-nodes-sub/main/clash.yaml
-# Note: Free public proxies, use at your own risk. Prefer HTTPS sites.
 
 mixed-port: 7890
 allow-lan: true
@@ -11,475 +11,475 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: Node-01-socks5-23.230.200.136
-  password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
+- name: SOCKS5-1-72.57.228.30
   type: socks5
-  username: uqywawrz
-  udp: true
-- name: Node-02-socks5-72.57.228.87
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  type: socks5
-  username: UBXich0K
-  udp: true
-- name: Node-03-socks5-72.57.228.30
-  password: VvUAFi2E
-  port: 62000
   server: 72.57.228.30
-  skip-cert-verify: true
-  type: socks5
+  port: 62000
   udp: true
   username: UBXich0K
-- name: Node-04-socks5-103.18.230.166
-  password: jpmqsctc
-  port: 42000
-  server: 103.18.230.166
+  password: VvUAFi2E
+- name: SOCKS5-2-72.57.228.87
   type: socks5
-  username: um3v8zkl
-  udp: true
-- name: Node-05-socks5-198.87.102.86
-  password: KzL82W3E
+  server: 72.57.228.87
   port: 62000
-  server: 198.87.102.86
-  type: socks5
-  username: Q7rN4d2S
   udp: true
-- name: Node-06-socks5-45.201.36.125
-  password: wj2sNvDu
+  username: UBXich0K
+  password: VvUAFi2E
+- name: SOCKS5-3-23.230.200.136
+  type: socks5
+  server: 23.230.200.136
   port: 62000
-  server: 45.201.36.125
-  type: socks5
-  username: y2stTQnf
   udp: true
-- name: Node-07-socks5-87.81.70.254
-  password: Ksnervw2
-  port: 42000
-  server: 87.81.70.254
+  username: uqywawrz
+  password: tta09q3b
+- name: SOCKS5-4-45.61.188.134
   type: socks5
-  username: user2523
+  server: 45.61.188.134
+  port: 44499
   udp: true
-- name: Node-08-socks5-102.129.139.224
-  password: wJEDdr08
-  port: 42000
-  server: 102.129.139.224
-  type: socks5
-  username: 6ymFhLgB
+- name: HTTP-5-disp.oxylabs.io
+  type: http
+  server: disp.oxylabs.io
+  port: 8002
   udp: true
-- name: Node-09-socks5-87.81.70.250
-  password: Ksnervw2
-  port: 42000
-  server: 87.81.70.250
-  type: socks5
-  username: user2523
-  udp: true
-- name: Node-10-socks5-151.246.108.99
-  password: fAgE2jqK
-  port: 42000
-  server: 151.246.108.99
-  type: socks5
-  username: h87527jJ
-  udp: true
-- name: Node-11-socks5-151.246.108.69
-  password: fAgE2jqK
-  port: 42000
-  server: 151.246.108.69
-  type: socks5
-  username: h87527jJ
-  udp: true
-- name: Node-12-socks5-151.246.109.86
-  password: 1pB7HV6u
-  port: 42000
-  server: 151.246.109.86
-  type: socks5
-  username: AJ3d9gJw
-  udp: true
-- name: Node-13-socks5-221.133.22.51
-  password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.51
-  type: socks5
-  username: KUs4xRXd
-  udp: true
-- name: Node-14-socks5-103.14.164.126
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.126
-  type: socks5
-  username: route164JIa2CBPxfy
-  udp: true
-- name: Node-15-socks5-121.169.46.116
-  port: 1090
-  server: 121.169.46.116
-  tls: false
-  type: socks5
-  username: T2clM0QlM0Q6
-  udp: true
-- name: Node-16-http-154.26.192.123
-  password: gs4BXwT6SW
-  port: 10988
+  username: disp_c0aefd0b
+  password: lRTre5b4_qv+
+- name: HTTP-6-154.26.192.123
+  type: http
   server: 154.26.192.123
-  tls: false
-  type: http
+  port: 10988
+  udp: true
   username: fQ67Dpe5dU
-  udp: true
-- name: Node-17-socks5-216.132.114.27
-  password: 75bPoRcB
+  password: gs4BXwT6SW
+- name: SOCKS5-7-198.87.102.86
+  type: socks5
+  server: 198.87.102.86
   port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
   udp: true
-- name: Node-18-socks5-103.248.150.50
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
+  username: Q7rN4d2S
+  password: KzL82W3E
+- name: SOCKS5-8-45.201.36.125
   type: socks5
+  server: 45.201.36.125
+  port: 62000
+  udp: true
+  username: y2stTQnf
+  password: wj2sNvDu
+- name: SOCKS5-9-103.248.150.66
+  type: socks5
+  server: 103.248.150.66
+  port: 42000
+  udp: true
   username: paZFN3JA
-  udp: true
-- name: Node-19-http-103.184.113.236
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  type: http
-  username: qT46DZLv
-  udp: true
-- name: Node-20-socks5-87.84.49.245
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.245
-  type: socks5
-  username: ks878449260d
-  udp: true
-- name: Node-21-socks5-151.246.109.158
-  password: 1pB7HV6u
-  port: 42000
-  server: 151.246.109.158
-  type: socks5
-  username: AJ3d9gJw
-  udp: true
-- name: Node-22-socks5-109.66.136.194
-  password: zdnivBaI
-  port: 62000
-  server: 109.66.136.194
-  type: socks5
-  username: r3ZzP8WW
-  udp: true
-- name: Node-23-socks5-87.84.49.206
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.206
-  type: socks5
-  username: ks878449260d
-  udp: true
-- name: Node-24-socks5-82.47.152.151
-  password: Ks4Iab43
-  port: 42000
-  server: 82.47.152.151
-  type: socks5
-  username: userLjVB
-  udp: true
-- name: Node-25-socks5-221.133.22.195
-  password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.195
-  type: socks5
-  username: KUs4xRXd
-  udp: true
-- name: Node-26-socks5-168.222.8.4
-  password: ao3W5ZML
-  port: 42000
-  server: 168.222.8.4
-  type: socks5
-  username: JPjarpW3
-  udp: true
-- name: Node-27-socks5-103.14.164.30
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
-  type: socks5
-  username: route164JIa2CBPxfy
-  udp: true
-- name: Node-28-socks5-87.83.236.186
-  password: -D3s0GRfhYcd9Z4vaBy04ina
-  port: 62000
-  server: 87.83.236.186
-  tls: false
-  type: socks5
-  udp: true
-  username: ks8783236c597
-- name: Node-29-socks5-103.248.150.238
+  password: EGJDy5Kg
+- name: SOCKS5-10-103.248.150.238
   type: socks5
   server: 103.248.150.238
   port: 42000
+  udp: true
   username: tB4vN7qP
   password: J5rM2xL9
-  udp: true
-- name: Node-30-socks5-183.106.215.208
+- name: SOCKS5-11-103.248.150.166
   type: socks5
-  server: 183.106.215.208
-  port: 1080
-  udp: true
-- name: Node-31-socks5-47.242.19.215
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
-  udp: true
-- name: Node-32-socks5-103.14.164.202
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  server: 103.248.150.166
   port: 42000
-  server: 103.14.164.202
-  type: socks5
-  username: route164JIa2CBPxfy
   udp: true
-- name: Node-33-socks5-8.217.208.190
+  username: x0dM1dTw
+  password: ZWCdC3C1
+- name: SOCKS5-12-103.248.150.50
   type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
+  server: 103.248.150.50
+  port: 42000
   udp: true
-- name: Node-34-socks5-101.36.104.239
-  server: 101.36.104.239
-  port: 10808
+  username: paZFN3JA
+  password: EGJDy5Kg
+- name: SOCKS5-13-102.129.139.224
   type: socks5
+  server: 102.129.139.224
+  port: 42000
   udp: true
-- name: Node-35-socks5-45.61.188.134
-  port: 44499
-  server: 45.61.188.134
+  username: 6ymFhLgB
+  password: wJEDdr08
+- name: SOCKS5-14-103.18.230.166
   type: socks5
+  server: 103.18.230.166
+  port: 42000
   udp: true
-- name: Node-36-socks5-43.162.113.87
+  username: um3v8zkl
+  password: jpmqsctc
+- name: SOCKS5-15-87.84.49.245
   type: socks5
-  server: 43.162.113.87
-  port: 2080
+  server: 87.84.49.245
+  port: 62000
   udp: true
-- name: Node-37-socks5-45.149.204.188
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: HTTP-16-103.184.113.236
+  type: http
+  server: 103.184.113.236
+  port: 62000
+  udp: true
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: SOCKS5-17-144.225.47.82
+  type: socks5
+  server: 144.225.47.82
+  port: 42000
+  udp: true
+  username: Tek2x6av
+  password: DJy1T0dt
+- name: SOCKS5-18-221.133.22.51
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  udp: true
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: SOCKS5-19-184.185.2.12
+  type: socks5
+  server: 184.185.2.12
+  port: 4145
+  udp: true
+- name: SOCKS5-20-45.149.204.188
   type: socks5
   server: 45.149.204.188
   port: 10802
   udp: true
-- name: Node-38-socks5-184.178.172.25
-  type: socks5
-  server: 184.178.172.25
-  port: 15291
-  udp: true
-- name: Node-39-socks5-184.178.172.23
-  type: socks5
-  server: 184.178.172.23
-  port: 4145
-  udp: true
-- name: Node-40-socks5-184.182.240.12
-  type: socks5
-  server: 184.182.240.12
-  port: 4145
-  udp: true
-- name: Node-41-socks5-184.181.217.201
-  type: socks5
-  server: 184.181.217.201
-  port: 4145
-  udp: true
-- name: Node-42-socks5-184.181.178.33
-  type: socks5
-  server: 184.181.178.33
-  port: 4145
-  udp: true
-- name: Node-43-socks5-98.191.0.37
-  type: socks5
-  server: 98.191.0.37
-  port: 4145
-  udp: true
-- name: Node-44-socks5-184.181.217.220
-  type: socks5
-  server: 184.181.217.220
-  port: 4145
-  udp: true
-- name: Node-45-socks5-184.181.217.213
-  type: socks5
-  server: 184.181.217.213
-  port: 4145
-  udp: true
-- name: Node-46-socks5-82.214.91.50
-  type: socks5
-  server: 82.214.91.50
-  port: 1080
-  udp: true
-- name: Node-47-socks5-184.178.172.3
+- name: SOCKS5-21-184.178.172.3
   type: socks5
   server: 184.178.172.3
   port: 4145
   udp: true
-- name: Node-48-socks5-184.178.172.17
+- name: SOCKS5-22-184.178.172.18
   type: socks5
-  server: 184.178.172.17
+  server: 184.178.172.18
+  port: 15280
+  udp: true
+- name: SOCKS5-23-5.255.117.250
+  type: socks5
+  server: 5.255.117.250
+  port: 1080
+  udp: true
+- name: SOCKS5-24-184.181.217.194
+  type: socks5
+  server: 184.181.217.194
   port: 4145
   udp: true
-- name: Node-49-socks5-172.245.21.34
+- name: SOCKS5-25-184.178.172.26
   type: socks5
-  server: 172.245.21.34
-  port: 42159
+  server: 184.178.172.26
+  port: 4145
   udp: true
-- name: Node-50-socks5-172.245.21.34
+- name: SOCKS5-26-72.207.33.64
   type: socks5
-  server: 172.245.21.34
-  port: 38755
+  server: 72.207.33.64
+  port: 4145
   udp: true
-- name: Node-51-socks5-72.49.49.11
+- name: SOCKS5-27-98.191.0.47
+  type: socks5
+  server: 98.191.0.47
+  port: 4145
+  udp: true
+- name: SOCKS5-28-72.49.49.11
   type: socks5
   server: 72.49.49.11
   port: 31034
   udp: true
-- name: Node-52-socks5-208.102.51.6
+- name: SOCKS5-29-208.102.51.6
   type: socks5
   server: 208.102.51.6
   port: 58208
   udp: true
-- name: Node-53-socks5-216.68.128.121
+- name: SOCKS5-30-216.68.128.121
   type: socks5
   server: 216.68.128.121
   port: 4145
   udp: true
-- name: Node-54-socks5-121.241.64.115
+- name: SOCKS5-31-72.195.101.99
+  type: socks5
+  server: 72.195.101.99
+  port: 4145
+  udp: true
+- name: SOCKS5-32-72.195.34.35
+  type: socks5
+  server: 72.195.34.35
+  port: 27360
+  udp: true
+- name: SOCKS5-33-98.175.31.195
+  type: socks5
+  server: 98.175.31.195
+  port: 4145
+  udp: true
+- name: SOCKS5-34-184.182.240.12
+  type: socks5
+  server: 184.182.240.12
+  port: 4145
+  udp: true
+- name: SOCKS5-35-217.147.236.209
+  type: socks5
+  server: 217.147.236.209
+  port: 8080
+  udp: true
+- name: SOCKS5-36-194.44.130.218
+  type: socks5
+  server: 194.44.130.218
+  port: 1080
+  udp: true
+- name: SOCKS5-37-82.180.146.251
+  type: socks5
+  server: 82.180.146.251
+  port: 10800
+  udp: true
+- name: SOCKS5-38-121.241.64.115
   type: socks5
   server: 121.241.64.115
   port: 1080
   udp: true
-- name: Node-55-socks5-184.185.2.12
+- name: SOCKS5-39-184.182.240.211
   type: socks5
-  server: 184.185.2.12
+  server: 184.182.240.211
   port: 4145
+  udp: true
+- name: SOCKS5-40-123.58.219.171
+  type: socks5
+  server: 123.58.219.171
+  port: 10808
+  udp: true
+- name: SOCKS5-41-190.218.162.253
+  type: socks5
+  server: 190.218.162.253
+  port: 1080
+  udp: true
+- name: SOCKS5-42-213.231.6.18
+  type: socks5
+  server: 213.231.6.18
+  port: 1080
+  udp: true
+- name: SOCKS5-43-78.131.12.138
+  type: socks5
+  server: 78.131.12.138
+  port: 1080
+  udp: true
+- name: SOCKS5-44-47.247.131.18
+  type: socks5
+  server: 47.247.131.18
+  port: 1080
+  udp: true
+- name: SOCKS5-45-172.245.21.34
+  type: socks5
+  server: 172.245.21.34
+  port: 44645
+  udp: true
+- name: SOCKS5-46-213.7.193.30
+  type: socks5
+  server: 213.7.193.30
+  port: 1080
+  udp: true
+- name: SOCKS5-47-32.236.120.89
+  type: socks5
+  server: 32.236.120.89
+  port: 5000
+  udp: true
+- name: SOCKS5-48-195.123.196.1
+  type: socks5
+  server: 195.123.196.1
+  port: 1080
+  udp: true
+- name: SOCKS5-49-122.187.52.182
+  type: socks5
+  server: 122.187.52.182
+  port: 1080
+  udp: true
+- name: SOCKS5-50-114.79.168.18
+  type: socks5
+  server: 114.79.168.18
+  port: 1080
+  udp: true
+- name: SOCKS5-51-178.253.103.220
+  type: socks5
+  server: 178.253.103.220
+  port: 1080
+  udp: true
+- name: SOCKS5-52-62.162.71.220
+  type: socks5
+  server: 62.162.71.220
+  port: 1080
+  udp: true
+- name: SOCKS5-53-43.162.113.87
+  type: socks5
+  server: 43.162.113.87
+  port: 2080
+  udp: true
+- name: SOCKS5-54-177.10.229.87
+  type: socks5
+  server: 177.10.229.87
+  port: 1080
+  udp: true
+- name: SOCKS5-55-172.245.21.34
+  type: socks5
+  server: 172.245.21.34
+  port: 40001
+  udp: true
+- name: SOCKS5-56-103.36.11.18
+  type: socks5
+  server: 103.36.11.18
+  port: 8199
+  udp: true
+- name: SOCKS5-57-110.76.144.112
+  type: socks5
+  server: 110.76.144.112
+  port: 1080
+  udp: true
+- name: SOCKS5-58-181.129.93.14
+  type: socks5
+  server: 181.129.93.14
+  port: 1080
+  udp: true
+- name: SOCKS5-59-82.207.9.122
+  type: socks5
+  server: 82.207.9.122
+  port: 1080
+  udp: true
+- name: SOCKS5-60-47.247.131.66
+  type: socks5
+  server: 47.247.131.66
+  port: 1080
   udp: true
 proxy-groups:
 - name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - Node-01-socks5-23.230.200.136
-  - Node-02-socks5-72.57.228.87
-  - Node-03-socks5-72.57.228.30
-  - Node-04-socks5-103.18.230.166
-  - Node-05-socks5-198.87.102.86
-  - Node-06-socks5-45.201.36.125
-  - Node-07-socks5-87.81.70.254
-  - Node-08-socks5-102.129.139.224
-  - Node-09-socks5-87.81.70.250
-  - Node-10-socks5-151.246.108.99
-  - Node-11-socks5-151.246.108.69
-  - Node-12-socks5-151.246.109.86
-  - Node-13-socks5-221.133.22.51
-  - Node-14-socks5-103.14.164.126
-  - Node-15-socks5-121.169.46.116
-  - Node-16-http-154.26.192.123
-  - Node-17-socks5-216.132.114.27
-  - Node-18-socks5-103.248.150.50
-  - Node-19-http-103.184.113.236
-  - Node-20-socks5-87.84.49.245
-  - Node-21-socks5-151.246.109.158
-  - Node-22-socks5-109.66.136.194
-  - Node-23-socks5-87.84.49.206
-  - Node-24-socks5-82.47.152.151
-  - Node-25-socks5-221.133.22.195
-  - Node-26-socks5-168.222.8.4
-  - Node-27-socks5-103.14.164.30
-  - Node-28-socks5-87.83.236.186
-  - Node-29-socks5-103.248.150.238
-  - Node-30-socks5-183.106.215.208
-  - Node-31-socks5-47.242.19.215
-  - Node-32-socks5-103.14.164.202
-  - Node-33-socks5-8.217.208.190
-  - Node-34-socks5-101.36.104.239
-  - Node-35-socks5-45.61.188.134
-  - Node-36-socks5-43.162.113.87
-  - Node-37-socks5-45.149.204.188
-  - Node-38-socks5-184.178.172.25
-  - Node-39-socks5-184.178.172.23
-  - Node-40-socks5-184.182.240.12
-  - Node-41-socks5-184.181.217.201
-  - Node-42-socks5-184.181.178.33
-  - Node-43-socks5-98.191.0.37
-  - Node-44-socks5-184.181.217.220
-  - Node-45-socks5-184.181.217.213
-  - Node-46-socks5-82.214.91.50
-  - Node-47-socks5-184.178.172.3
-  - Node-48-socks5-184.178.172.17
-  - Node-49-socks5-172.245.21.34
-  - Node-50-socks5-172.245.21.34
-  - Node-51-socks5-72.49.49.11
-  - Node-52-socks5-208.102.51.6
-  - Node-53-socks5-216.68.128.121
-  - Node-54-socks5-121.241.64.115
-  - Node-55-socks5-184.185.2.12
+  - DIRECT
+  - SOCKS5-1-72.57.228.30
+  - SOCKS5-2-72.57.228.87
+  - SOCKS5-3-23.230.200.136
+  - SOCKS5-4-45.61.188.134
+  - HTTP-5-disp.oxylabs.io
+  - HTTP-6-154.26.192.123
+  - SOCKS5-7-198.87.102.86
+  - SOCKS5-8-45.201.36.125
+  - SOCKS5-9-103.248.150.66
+  - SOCKS5-10-103.248.150.238
+  - SOCKS5-11-103.248.150.166
+  - SOCKS5-12-103.248.150.50
+  - SOCKS5-13-102.129.139.224
+  - SOCKS5-14-103.18.230.166
+  - SOCKS5-15-87.84.49.245
+  - HTTP-16-103.184.113.236
+  - SOCKS5-17-144.225.47.82
+  - SOCKS5-18-221.133.22.51
+  - SOCKS5-19-184.185.2.12
+  - SOCKS5-20-45.149.204.188
+  - SOCKS5-21-184.178.172.3
+  - SOCKS5-22-184.178.172.18
+  - SOCKS5-23-5.255.117.250
+  - SOCKS5-24-184.181.217.194
+  - SOCKS5-25-184.178.172.26
+  - SOCKS5-26-72.207.33.64
+  - SOCKS5-27-98.191.0.47
+  - SOCKS5-28-72.49.49.11
+  - SOCKS5-29-208.102.51.6
+  - SOCKS5-30-216.68.128.121
+  - SOCKS5-31-72.195.101.99
+  - SOCKS5-32-72.195.34.35
+  - SOCKS5-33-98.175.31.195
+  - SOCKS5-34-184.182.240.12
+  - SOCKS5-35-217.147.236.209
+  - SOCKS5-36-194.44.130.218
+  - SOCKS5-37-82.180.146.251
+  - SOCKS5-38-121.241.64.115
+  - SOCKS5-39-184.182.240.211
+  - SOCKS5-40-123.58.219.171
+  - SOCKS5-41-190.218.162.253
+  - SOCKS5-42-213.231.6.18
+  - SOCKS5-43-78.131.12.138
+  - SOCKS5-44-47.247.131.18
+  - SOCKS5-45-172.245.21.34
+  - SOCKS5-46-213.7.193.30
+  - SOCKS5-47-32.236.120.89
+  - SOCKS5-48-195.123.196.1
+  - SOCKS5-49-122.187.52.182
+  - SOCKS5-50-114.79.168.18
+  - SOCKS5-51-178.253.103.220
+  - SOCKS5-52-62.162.71.220
+  - SOCKS5-53-43.162.113.87
+  - SOCKS5-54-177.10.229.87
+  - SOCKS5-55-172.245.21.34
+  - SOCKS5-56-103.36.11.18
+  - SOCKS5-57-110.76.144.112
+  - SOCKS5-58-181.129.93.14
+  - SOCKS5-59-82.207.9.122
+  - SOCKS5-60-47.247.131.66
 - name: 自动选择
   type: url-test
   proxies:
-  - Node-01-socks5-23.230.200.136
-  - Node-02-socks5-72.57.228.87
-  - Node-03-socks5-72.57.228.30
-  - Node-04-socks5-103.18.230.166
-  - Node-05-socks5-198.87.102.86
-  - Node-06-socks5-45.201.36.125
-  - Node-07-socks5-87.81.70.254
-  - Node-08-socks5-102.129.139.224
-  - Node-09-socks5-87.81.70.250
-  - Node-10-socks5-151.246.108.99
-  - Node-11-socks5-151.246.108.69
-  - Node-12-socks5-151.246.109.86
-  - Node-13-socks5-221.133.22.51
-  - Node-14-socks5-103.14.164.126
-  - Node-15-socks5-121.169.46.116
-  - Node-16-http-154.26.192.123
-  - Node-17-socks5-216.132.114.27
-  - Node-18-socks5-103.248.150.50
-  - Node-19-http-103.184.113.236
-  - Node-20-socks5-87.84.49.245
-  - Node-21-socks5-151.246.109.158
-  - Node-22-socks5-109.66.136.194
-  - Node-23-socks5-87.84.49.206
-  - Node-24-socks5-82.47.152.151
-  - Node-25-socks5-221.133.22.195
-  - Node-26-socks5-168.222.8.4
-  - Node-27-socks5-103.14.164.30
-  - Node-28-socks5-87.83.236.186
-  - Node-29-socks5-103.248.150.238
-  - Node-30-socks5-183.106.215.208
-  - Node-31-socks5-47.242.19.215
-  - Node-32-socks5-103.14.164.202
-  - Node-33-socks5-8.217.208.190
-  - Node-34-socks5-101.36.104.239
-  - Node-35-socks5-45.61.188.134
-  - Node-36-socks5-43.162.113.87
-  - Node-37-socks5-45.149.204.188
-  - Node-38-socks5-184.178.172.25
-  - Node-39-socks5-184.178.172.23
-  - Node-40-socks5-184.182.240.12
-  - Node-41-socks5-184.181.217.201
-  - Node-42-socks5-184.181.178.33
-  - Node-43-socks5-98.191.0.37
-  - Node-44-socks5-184.181.217.220
-  - Node-45-socks5-184.181.217.213
-  - Node-46-socks5-82.214.91.50
-  - Node-47-socks5-184.178.172.3
-  - Node-48-socks5-184.178.172.17
-  - Node-49-socks5-172.245.21.34
-  - Node-50-socks5-172.245.21.34
-  - Node-51-socks5-72.49.49.11
-  - Node-52-socks5-208.102.51.6
-  - Node-53-socks5-216.68.128.121
-  - Node-54-socks5-121.241.64.115
-  - Node-55-socks5-184.185.2.12
-  url: http://www.gstatic.com/generate_204
+  - SOCKS5-1-72.57.228.30
+  - SOCKS5-2-72.57.228.87
+  - SOCKS5-3-23.230.200.136
+  - SOCKS5-4-45.61.188.134
+  - HTTP-5-disp.oxylabs.io
+  - HTTP-6-154.26.192.123
+  - SOCKS5-7-198.87.102.86
+  - SOCKS5-8-45.201.36.125
+  - SOCKS5-9-103.248.150.66
+  - SOCKS5-10-103.248.150.238
+  - SOCKS5-11-103.248.150.166
+  - SOCKS5-12-103.248.150.50
+  - SOCKS5-13-102.129.139.224
+  - SOCKS5-14-103.18.230.166
+  - SOCKS5-15-87.84.49.245
+  - HTTP-16-103.184.113.236
+  - SOCKS5-17-144.225.47.82
+  - SOCKS5-18-221.133.22.51
+  - SOCKS5-19-184.185.2.12
+  - SOCKS5-20-45.149.204.188
+  - SOCKS5-21-184.178.172.3
+  - SOCKS5-22-184.178.172.18
+  - SOCKS5-23-5.255.117.250
+  - SOCKS5-24-184.181.217.194
+  - SOCKS5-25-184.178.172.26
+  - SOCKS5-26-72.207.33.64
+  - SOCKS5-27-98.191.0.47
+  - SOCKS5-28-72.49.49.11
+  - SOCKS5-29-208.102.51.6
+  - SOCKS5-30-216.68.128.121
+  - SOCKS5-31-72.195.101.99
+  - SOCKS5-32-72.195.34.35
+  - SOCKS5-33-98.175.31.195
+  - SOCKS5-34-184.182.240.12
+  - SOCKS5-35-217.147.236.209
+  - SOCKS5-36-194.44.130.218
+  - SOCKS5-37-82.180.146.251
+  - SOCKS5-38-121.241.64.115
+  - SOCKS5-39-184.182.240.211
+  - SOCKS5-40-123.58.219.171
+  - SOCKS5-41-190.218.162.253
+  - SOCKS5-42-213.231.6.18
+  - SOCKS5-43-78.131.12.138
+  - SOCKS5-44-47.247.131.18
+  - SOCKS5-45-172.245.21.34
+  - SOCKS5-46-213.7.193.30
+  - SOCKS5-47-32.236.120.89
+  - SOCKS5-48-195.123.196.1
+  - SOCKS5-49-122.187.52.182
+  - SOCKS5-50-114.79.168.18
+  - SOCKS5-51-178.253.103.220
+  - SOCKS5-52-62.162.71.220
+  - SOCKS5-53-43.162.113.87
+  - SOCKS5-54-177.10.229.87
+  - SOCKS5-55-172.245.21.34
+  - SOCKS5-56-103.36.11.18
+  - SOCKS5-57-110.76.144.112
+  - SOCKS5-58-181.129.93.14
+  - SOCKS5-59-82.207.9.122
+  - SOCKS5-60-47.247.131.66
+  url: http://www.google.com/generate_204
   interval: 300
   tolerance: 50
 rules:
 - DOMAIN-SUFFIX,google.com,节点选择
 - DOMAIN-SUFFIX,youtube.com,节点选择
 - DOMAIN-SUFFIX,github.com,节点选择
-- DOMAIN-SUFFIX,twitter.com,节点选择
-- DOMAIN-SUFFIX,facebook.com,节点选择
-- DOMAIN-KEYWORD,google,节点选择
 - GEOIP,CN,DIRECT
 - MATCH,节点选择
